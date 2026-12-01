@@ -415,3 +415,19 @@ Opened
 
 Rank
 : 1
+
+
+<a id="bump-moves-layer-pins"></a>
+### rhizoid bump moves a [[layer]] pin, the device layer, like a tool or slice pin
+
+Status
+: open
+
+Note
+: Seen (linux-phone-oco docs row device-layer-pin-bumped-by-rhizoid, docs #1164): google-walleye-lab's devicebase.toml stayed at docs 0.18.0 while docs reached 0.21.0. Its last move was a hand run of ideal-knowledge-base's bin/follow.sh, and walleye's proven-list re-judge sat blocked two turns (walleye now moves it by hand, its row walleye-device-layer-to-docs-0-21-0). The edge is declared: docs' rhizoid.graph.toml [[layer]] pin=devicebase.toml, owner linux-phone-oco/docs, part device-layer/tables.toml, marker device, followers surya-lab, google-walleye-lab, device-template. Why (read on v0.3.13): graph.rs Layer has no moved_by, and commands/bump.rs never reads graph.layers; only status and check do. So decision 2026-11-23-every-pin-one-pushed-mover (every pin names one pushed mover) missed the layer kind: it has no mover at all, and the hourly rhizoid-bump timer passes it by. The fix: Layer gains moved_by (default rhizoid-bump); bump now moves a behind layer pin to the owner's latest tag_prefix release and lays the marked part as that release gives it (the same bytes follow.sh lays; the follow conformance test covers the part), with Cargo-style gate and land as for a tool; pin-one-copy applies. Proof: a fixture graph with a [[layer]] whose follower is two releases behind - bump now moves the pin and the marked part in one commit and the follower's status is current; then on the lab the rhizoid-bump timer lands surya-lab's and device-template's devicebase.toml by itself (walleye's is already moved by hand), and status shows no layer behind longer than one hour. Ranked 1: the open queue held nothing ranked, and a blocked lab is the weakest link.
+
+Opened
+: 2026-12-01
+
+Rank
+: 1
