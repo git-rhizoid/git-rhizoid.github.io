@@ -440,7 +440,7 @@ Status
 : open
 
 Note
-: Source: research rust-ide (2026-12-02), sent to the rhizoid lane. The author's word, 2026-12-02 (marshall-oco turn-2026-12-02-zed-through-our-rhizcut; ideal-agent decision 2026-12-02-zed-through-our-rhizcut). rhizoid add zed-industries/zed --patches integration, an [[integration]] edge, and an assemble list whose base is a stable tag (vX.Y.Z). The first topic is the Zed side of ACP PR #2154 (LSP proxy). Waits on the author's word for the fork itself, since that is outward. Measured: a stable minor every Wednesday and 1-3 patches a week (12 stable tags 2026-10-14..11-25; v1.30.2 latest); the repository is about 564 MB. Proof: an assembled tag on a stable release that builds.
+: Source: research rust-ide (2026-12-02), sent to the rhizoid lane. The author's word, 2026-12-02 (marshall-oco turn-2026-12-02-zed-through-our-rhizcut; ideal-agent decision 2026-12-02-zed-through-our-rhizcut). rhizoid add zed-industries/zed --patches integration, an [[integration]] edge, and an assemble list whose base is a stable tag (vX.Y.Z). The first topic is the Zed side of ACP PR #2154 (LSP proxy). The fork is made: the author said yes on 2026-12-02 ("1 yes"), and the Top made https://github.com/grenudi/zed (a public fork of zed-industries/zed, default branch main). He also allowed Zed to be built and installed on the lab as a user build. Nothing waits on his word now. Measured: a stable minor every Wednesday and 1-3 patches a week (12 stable tags 2026-10-14..11-25; v1.30.2 latest); the repository is about 564 MB. Proof: an assembled tag on a stable release that builds.
 
 Opened
 : 2026-12-02
