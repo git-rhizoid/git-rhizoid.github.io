@@ -431,3 +431,83 @@ Opened
 
 Rank
 : 1
+
+
+<a id="zed-integration-cutting"></a>
+### Zed as an integration cutting: grenudi/zed tracking zed-industries/zed's stable release tags, our changes as topics assembled onto each release
+
+Status
+: open
+
+Note
+: Source: research rust-ide (2026-12-02), sent to the rhizoid lane. The author's word, 2026-12-02 (marshall-oco turn-2026-12-02-zed-through-our-rhizcut; ideal-agent decision 2026-12-02-zed-through-our-rhizcut). rhizoid add zed-industries/zed --patches integration, an [[integration]] edge, and an assemble list whose base is a stable tag (vX.Y.Z). The first topic is the Zed side of ACP PR #2154 (LSP proxy). Waits on the author's word for the fork itself, since that is outward. Measured: a stable minor every Wednesday and 1-3 patches a week (12 stable tags 2026-10-14..11-25; v1.30.2 latest); the repository is about 564 MB. Proof: an assembled tag on a stable release that builds.
+
+Opened
+: 2026-12-02
+
+Rank
+: 2
+
+
+<a id="integration-follows-releases"></a>
+### An integration cutting that tracks fast releases carries its topics onto each new release by itself: merged with rerere, assembled, stopped and reported on a conflict
+
+Status
+: open
+
+Note
+: Source: research rust-ide (2026-12-02), sent to the rhizoid lane. Today, for an integration cutting tracking releases, update leaves rebasing the topics onto the newest release to the lane. Zed's weekly minor and 1-3 patches a week are too fast for hands. Wanted: on a new stable tag (at most daily, on a timer like rhizoid-bump), assemble the list onto it, with rerere replaying known resolutions as assemble already does (rerere-resolved), then tag and report. A conflict leaves the last good tag in place. Proof: a Zed stable release followed with no hand.
+
+Opened
+: 2026-12-02
+
+Rank
+: 3
+
+
+<a id="bump-follows-assembled-tags"></a>
+### bump moves a pin to an integration cutting's newest assembled tag, as it does to a cut tag
+
+Status
+: open
+
+Note
+: Source: research rust-ide (2026-12-02), sent to the rhizoid lane. The composed IDE's repository pins the assembled Zed tag that its nix expression builds. bump reads versions and RELEASE-cut.N tags of one-branch cuttings, not assembled int/{name}/{list}/{base}/{n} tags (checked on v0.3.13). Proof: rhizoid-bump moves the IDE repository's pin to the newest assembled tag.
+
+Opened
+: 2026-12-02
+
+Rank
+: 4
+
+
+<a id="carried-topic-names-its-rejection"></a>
+### A topic upstream rejected stays in the assemble list as carried, naming its upstream item, and status shows carried apart from on-its-way
+
+Status
+: open
+
+Note
+: Source: research rust-ide (2026-12-02), sent to the rhizoid lane. The author: rejected changes must stay without colliding with upstream updates. What exists (v0.3.13): assemble marks an entry already-in when the base holds it, so an accepted topic drops out by itself; send-back --fork prints carried-in=ID/BRANCH for the caller's upstreams record; tad q carried is linux-phone-oco docs' query over that record, not rhizoid's. What is missing: an assemble entry naming its upstream item (a PR and its state), so a rejected topic reads as carried (kept at every release), and status telling carried apart from on-its-way. Proof: a list with one carried and one accepted topic, assembled onto a new release.
+
+Opened
+: 2026-12-02
+
+Rank
+: 5
+
+
+<a id="send-back-as-pull-request"></a>
+### send-back for an upstream that takes GitHub pull requests: a topic drafted as a PR branch on the fork against upstream's main, with its range-diff since the last
+
+Status
+: open
+
+Note
+: Source: research rust-ide (2026-12-02), sent to the rhizoid lane. send-back drafts a mail series, which is a kernel's way. Zed and ACP take pull requests. rhizoid never opens the PR: the author opens it, since nothing goes upstream without his word. Proof: a Zed topic's draft PR branch, opened by the author.
+
+Opened
+: 2026-12-02
+
+Rank
+: 6
