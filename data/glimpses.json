@@ -43,3 +43,4 @@
 {"id":"g-20261201-214833","at":"2026-12-01T21:48:33Z","by":"mll","kind":"docs","summary":"Backlog bump-moves-layer-pins, rank 1: bump never moves a [[layer]] pin"}
 {"id":"g-20261202-122244","at":"2026-12-02T12:22:44Z","by":"mll","kind":"docs","summary":"Five backlog rows for a Zed rhizcut, ranked 2-6 after the layer pin"}
 {"id":"g-20261202-123104","at":"2026-12-02T12:31:04Z","by":"mll","kind":"docs","summary":"zed-integration-cutting: fork grenudi/zed made on the author's yes"}
+{"id":"g-20261203-102619","at":"2026-12-03T10:26:19Z","by":"mll","kind":"docs","summary":"Decision: rust-ide-one in rhizoid through its own settings, the author's words"}
