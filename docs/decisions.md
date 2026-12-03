@@ -188,3 +188,25 @@ About
 
 Research
 : 2026-11-23-reference-edge-research
+
+
+<a id="2026-12-03-rust-ide-one-in-rhizoid"></a>
+### 2026-12-03-rust-ide-one-in-rhizoid
+
+Date
+: 2026-12-03
+
+Brief
+: rhizoid's sessions get the rust-ide-one plugin through rhizoid's own .claude/settings.json: one rust-analyzer bridge per worktree being worked in.
+
+Decision
+: rhizoid carries .claude/settings.json naming the marketplace grenudi/rust-ide-one and enabling rust-ide-one@rust-ide-one, its text taken byte for byte from rust-ide-one main's own .claude/settings.json. The author's words, 2026-12-03: asked whether to enable it only in Rust repositories or for every session, "do what best fits our ways" (the Top chose Rust repositories only, each through its own project settings); on the bridges' memory, "about bridges we'll see on practise"; and in the rhizoid coordinator's session, "yes" to committing it here. The bridge needs the composition installed on the machine (nix run github:grenudi/rust-ide-one#install, a user build); it is on the lab.
+
+Why
+: rhizoid is a Rust workspace, and a session changing it gains rename, references and diagnostics from rust-analyzer instead of text search. A project's own settings scope the plugin to the repositories it fits, as the design's one bridge per worktree says.
+
+Rejected
+: Enabling it for every session in the user's settings: most sessions work in no Rust repository and would pay about 1.6 GB per bridge for nothing. A memory cap now: the author chose to see on practice first.
+
+About
+: rust-ide-one
