@@ -517,10 +517,10 @@ Rank
 ### rhizoid follow lays a base in a folder, named by the root idealkb.toml's base key (tad.toml's), as idealkb's follow.sh now does
 
 Status
-: open
+: done
 
 Note
-: Seen 2026-12-03 on rhizoid PR #60 (a settings file only): CI's 'Follow agrees with idealkb's follow.sh' clones ideal-knowledge-base main, and its bin/test-follow.sh now fails with rhizoid standing in: 'a base in a folder is laid in that folder, its pin at the root' / 'the file was not laid in the base folder' (crates/rhizoid-cli/tests/follow_agrees.rs:323). idealkb added it in #121 (968c7a7d, 2026-12-02: a base may live in a folder, named by base = in the root idealkb.toml) and #123 (76e07363: the base key is tad.toml's, tad 0.8.0). main's last push CI (12fac4b, 2026-11-23) was green, so every rhizoid change fails this check until follow learns it. Ranked 1: it blocks every landing, the layer pin included. Proof: the CI step green against idealkb main.
+: Seen 2026-12-03 on rhizoid PR #60 (a settings file only): CI's 'Follow agrees with idealkb's follow.sh' clones ideal-knowledge-base main, and its bin/test-follow.sh now fails with rhizoid standing in: 'a base in a folder is laid in that folder, its pin at the root' / 'the file was not laid in the base folder' (crates/rhizoid-cli/tests/follow_agrees.rs:323). idealkb added it in #121 (968c7a7d, 2026-12-02: a base may live in a folder, named by base = in the root idealkb.toml) and #123 (76e07363: the base key is tad.toml's, tad 0.8.0). main's last push CI (12fac4b, 2026-11-23) was green, so every rhizoid change fails this check until follow learns it. Ranked 1: it blocks every landing, the layer pin included. Proof: the CI step green against idealkb main. Done 2026-12-03 in rhizoid v0.3.14: follow finds the base folder as idealkb's bin/base-dir.sh does (the first base = "FOLDER" line of the root tad.toml, read as bytes; the root when none; a folder outside the repository or not there refused with base-dir.sh's words, exit 2) and lays the files there, the pin at the root (PR #61). follow_agrees compares eleven new scenarios with follow.sh v0.32.0 byte for byte and runs idealkb's test-follow.sh with rhizoid standing in; CI now clones idealkb at v0.32.0 (PR #62, decision 2026-12-03-ci-pins-idealkb). Left: a base folder that exists but cannot be entered (mode 000) ends follow.sh 2 at its cd and rhizoid later with 1.
 
 Opened
 : 2026-12-03

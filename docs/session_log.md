@@ -688,3 +688,21 @@ Considered
 
 Rejected
 : FETCH_HEAD: another fetch in the clone may write it between the fetch and the read.
+
+---
+
+
+<a id="2026-12-03-rhizoid-v0-3-14"></a>
+### rhizoid v0.3.14: follow lays a base in a folder; CI pins idealkb v0.32.0
+
+Entry date
+: 2026-12-03
+
+Done
+: v0.3.14 (PR #61 follow, PR #62 CI pin, release PR #63): rhizoid follow lays a base in the folder its root tad.toml names, its pin at the root, as idealkb's follow.sh does since #121/#123 (v0.32.0); CI's conformance step clones idealkb at v0.32.0. The [[tool]] edge that lets rhizoid-bump move that line was written for docs' rhizoid.graph.toml and checked on a copy (rhizoid check: tools=9; status: current idealkb-follow-conformance 0.32.0); docs' graph is orchestration's, so the edge went to it, not into docs. Then rhizoid PR #60 (rust-ide-one plugin settings) rebased unchanged and landed.
+
+Considered
+: Base folder as a path read from text, or as bytes like sed: bytes, so a folder whose name is not UTF-8 is still found (the review's finding).
+
+Rejected
+: Landing the CI pin first: its CI would run v0.32.0's test-follow against a follow that did not yet know a base folder.
