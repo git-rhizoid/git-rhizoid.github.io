@@ -45,3 +45,4 @@
 {"id":"g-20261202-123104","at":"2026-12-02T12:31:04Z","by":"mll","kind":"docs","summary":"zed-integration-cutting: fork grenudi/zed made on the author's yes"}
 {"id":"g-20261203-102619","at":"2026-12-03T10:26:19Z","by":"mll","kind":"docs","summary":"Decision: rust-ide-one in rhizoid through its own settings, the author's words"}
 {"id":"g-20261203-102656","at":"2026-12-03T10:26:56Z","by":"mll","kind":"docs","summary":"Backlog follow-lays-base-in-folder, rank 1: idealkb's new case fails rhizoid CI"}
+{"id":"g-20261203-103937","at":"2026-12-03T10:39:37Z","by":"mll","kind":"docs","summary":"Decision: rhizoid CI pins idealkb, moved by rhizoid-bump"}

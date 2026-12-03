@@ -210,3 +210,25 @@ Rejected
 
 About
 : rust-ide-one
+
+
+<a id="2026-12-03-ci-pins-idealkb"></a>
+### 2026-12-03-ci-pins-idealkb
+
+Date
+: 2026-12-03
+
+Brief
+: rhizoid's CI runs the follow conformance test against a pinned idealkb release, moved by rhizoid-bump, not against idealkb main.
+
+Decision
+: The CI step 'Follow agrees with idealkb's follow.sh' clones grenudi/ideal-knowledge-base at a release tag (git clone --depth 1 --branch v{version}), starting at v0.32.0, the first release with a base in a folder (#121, #123). The pin is one line in .github/workflows/ci.yml, declared as a [[tool]] edge in docs' rhizoid.graph.toml (source grenudi/ideal-knowledge-base, tag_prefix v, pin .github/workflows/ci.yml, line with {version}, follower git-rhizoid/rhizoid), moved by the hourly rhizoid-bump timer with --land. A new idealkb release then arrives as its own bump pull request whose CI is the conformance gate; a failure stays a draft PR for the builder, as decision 2026-11-23-every-pin-one-pushed-mover says.
+
+Why
+: Seen 2026-12-03: idealkb #121/#123 added a test-follow case, and every rhizoid PR failed CI, including #60, which changed only a settings file. An unpinned dependency moves under every change; a pinned one moves in one place, where its failure is read for what it is. The pin with a mover keeps rhizoid at most one hour behind, with no hand.
+
+Rejected
+: Testing against idealkb main: any idealkb change breaks unrelated rhizoid changes (what happened). A pin with no mover: rhizoid falls behind idealkb with nothing saying so, the drift the pins decision exists to prevent. A scheduled run against main beside the pinned one: a second signal and a second thing to watch, where the bump PR already is the signal.
+
+About
+: follow
