@@ -446,7 +446,7 @@ Opened
 : 2026-12-02
 
 Rank
-: 4
+: 5
 
 
 <a id="integration-follows-releases"></a>
@@ -462,7 +462,7 @@ Opened
 : 2026-12-02
 
 Rank
-: 5
+: 6
 
 
 <a id="bump-follows-assembled-tags"></a>
@@ -478,7 +478,7 @@ Opened
 : 2026-12-02
 
 Rank
-: 6
+: 7
 
 
 <a id="carried-topic-names-its-rejection"></a>
@@ -494,7 +494,7 @@ Opened
 : 2026-12-02
 
 Rank
-: 7
+: 8
 
 
 <a id="send-back-as-pull-request"></a>
@@ -510,7 +510,7 @@ Opened
 : 2026-12-02
 
 Rank
-: 8
+: 9
 
 
 <a id="follow-lays-base-in-folder"></a>
@@ -536,7 +536,7 @@ Status
 : open
 
 Note
-: From orchestration via the Top, 2026-12-04: rhizoid-bump refuses walleye's osfact pin over research/walleye-bootimage/2026-12-02-proven-2/pack-0.31.0.sh.txt:3 (beside device.toml:459), and surya-lab's lpoco-attended pin over procedures/attended-session.rs:20. Looked first (v0.3.15): the mechanism exists. pin-copies-skip-records (v0.3.7, #45) skips any file the follower's own .gitattributes marks rhizoid-records. google-walleye-lab marks data/** and docs/** but not research/**, and surya-lab has no .gitattributes. surya's line 20 is a real second pin: the rust-script header's lpoco-attended tag beside its steps crate (orchestration's attended-pin-is-one-pin), so it is surya's to move. The sign is rhizoid's: bump.rs:153 says only 'move every copy to one place, then bump', so a follower with dated history is told to edit its history. Wanted: the refusal, and status's pin-copies line, list each copy's file:line and say both ways: a second pin is moved to the pin file, or history is marked (PATH rhizoid-records in that repository's .gitattributes). Rejected: rhizoid skipping research/ by name, or a history list in the graph. Decision 2026-11-23-every-pin-one-pushed-mover (5) keeps the mark where the files live, with no list in rhizoid or the graph. Followers' lines (walleye: research/** rhizoid-records) are each lab's own change, filed for them by orchestration. Proof: a fixture with one copy in an unmarked dated file, where the refusal names the file:line and the mark line.
+: From orchestration via the Top, 2026-12-04: rhizoid-bump refuses walleye's osfact pin over research/walleye-bootimage/2026-12-02-proven-2/pack-0.31.0.sh.txt:3 (beside device.toml:459), and surya-lab's lpoco-attended pin over procedures/attended-session.rs:20. Looked first (v0.3.15): the mechanism exists. pin-copies-skip-records (v0.3.7, #45) skips any file the follower's own .gitattributes marks rhizoid-records. google-walleye-lab marks data/** and docs/** but not research/**, and surya-lab has no .gitattributes. surya's line 20 is a real second pin: the rust-script header's lpoco-attended tag beside its steps crate (orchestration's attended-pin-is-one-pin), so it is surya's to move. The sign is rhizoid's: bump.rs:153 says only 'move every copy to one place, then bump', so a follower with dated history is told to edit its history. Wanted: the refusal, and status's pin-copies line, list each copy's file:line and say both ways: a second pin is moved to the pin file, or history is marked (PATH rhizoid-records in that repository's .gitattributes). Rejected: rhizoid skipping research/ by name, or a history list in the graph. Decision 2026-11-23-every-pin-one-pushed-mover (5) keeps the mark where the files live, with no list in rhizoid or the graph. Followers' lines (walleye: research/** rhizoid-records) are each lab's own change, filed for them by orchestration. Proof: a fixture with one copy in an unmarked dated file, where the refusal names the file:line and the mark line. Amended 2026-12-04 on orchestration's wider proposal (rhizoid counts only a line a build or run reads, never a comment or research/): decided no. rhizoid finds a copy by the tag name in any file. Knowing which lines a build reads, or what a comment is, would need one parser per file kind, and a commented-out pin line is exactly the copy that misleads the next reader. History belongs in records: a whole file of history (research/, a fixture of a past image) is marked rhizoid-records where it lives; a version word in a live file's comment (walleye's device.toml and tests/host) is history in the wrong place, moved to a record or dropped. So walleye queues its row to drop or move those version words, once, and they do not come back with a bump. Rejected: comment-aware matching (per-language parsing, hides commented-out pins); counting only files a build reads (rhizoid cannot know it).
 
 Opened
 : 2026-12-04
@@ -553,6 +553,22 @@ Status
 
 Note
 : From linux-phone-oco docs row rhizoid-assemble-carries-sibling-board-topic-resolutions (docs #1265), raised by walleye's coordinator: topic/walleye-ufs had to be remade and force-pushed (old tip archive/walleye-ufs-154117b633db, google-walleye-lab #1864) because it met the panel and touch topics in the board file. topic/walleye-nfc and topic/walleye-modem both append at its end and will meet it before NFC and the modem join the proven base. What exists (v0.3.15): assemble merges with rerere on and marks an entry rerere-resolved when a recorded resolution replays (git_cli.rs share_rerere, rhizoid's home). Not known yet: why the ufs case needed a remade topic, whether no resolution was recorded, the record was not where assemble ran, or the resolution was never carried with the list. The builder reads google-walleye-lab #1864 first. Proof (docs' row): rhizoid's test, failing first: two topics appending at the same board file's end assemble with the recorded resolution, without a force-pushed topic.
+
+Opened
+: 2026-12-04
+
+Rank
+: 4
+
+
+<a id="bump-names-the-revision-it-read"></a>
+### bump names, on each line, the revision and fetch time it read the pin and the source's tags at, and never acts on an unfetched read
+
+Status
+: open
+
+Note
+: From orchestration via the Top, 2026-12-04: a bump read walleye's osfact pin as 0.31.0 with 'latest 0.33.0' while walleye's main pins 0.38.0 (bin/install-osfact.sh); orchestration closed the stale google-walleye-lab #1812 (branch rhizoid/bump/osfact-0.31.1, opened 2026-12-02 17:08). Looked first: the rhizoid-bump unit always runs bump now --fetch --land on the graph read from origin/main; without --fetch, bump reads each clone as it is, saying nothing of its age. walleye's main moved 0.31.0 -> 0.38.0 only on 2026-12-04 02:34, by hand inside a feature PR (#1879), and lab-tools tagged osfact-v0.37.x and v0.38.0 meanwhile. So not known yet: whether that read was a hand run without --fetch on a stale clone, a fetch that failed, or a correct read made before main moved, with the PR left open after. Wanted either way: each bump and status line names the commit and fetch time it read (pin and source tags), and bump now refuses to push from a clone not fetched in this run. Proof: a fixture whose follower clone is behind its origin: bump now without --fetch refuses and names the stale revision; with --fetch it moves the pin from origin's main.
 
 Opened
 : 2026-12-04
