@@ -49,3 +49,4 @@
 {"id":"g-20261203-110732","at":"2026-12-03T11:07:32Z","by":"mll","kind":"docs","summary":"rhizoid v0.3.14: follow lays a base in a folder, CI pins idealkb; backlog row done","advances":"backlog:follow-lays-base-in-folder"}
 {"id":"g-20261204-030245","at":"2026-12-04T03:02:45Z","by":"mll","kind":"docs","summary":"Backlog: pin-copy refusal tells history apart (1); assemble sibling resolutions (3)"}
 {"id":"g-20261204-030418","at":"2026-12-04T03:04:18Z","by":"mll","kind":"docs","summary":"Backlog: pin copies are not comment-aware; bump names what it read (3)"}
+{"id":"g-20261204-040621","at":"2026-12-04T04:06:21Z","by":"mll","kind":"docs","summary":"bump-names-the-revision-it-read: the 0.38.0 read predated the 0.39.0 tag"}
