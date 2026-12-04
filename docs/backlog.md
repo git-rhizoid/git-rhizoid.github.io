@@ -446,7 +446,7 @@ Opened
 : 2026-12-02
 
 Rank
-: 3
+: 4
 
 
 <a id="integration-follows-releases"></a>
@@ -462,7 +462,7 @@ Opened
 : 2026-12-02
 
 Rank
-: 4
+: 5
 
 
 <a id="bump-follows-assembled-tags"></a>
@@ -478,7 +478,7 @@ Opened
 : 2026-12-02
 
 Rank
-: 5
+: 6
 
 
 <a id="carried-topic-names-its-rejection"></a>
@@ -494,7 +494,7 @@ Opened
 : 2026-12-02
 
 Rank
-: 6
+: 7
 
 
 <a id="send-back-as-pull-request"></a>
@@ -510,7 +510,7 @@ Opened
 : 2026-12-02
 
 Rank
-: 7
+: 8
 
 
 <a id="follow-lays-base-in-folder"></a>
@@ -527,3 +527,35 @@ Opened
 
 Rank
 : 1
+
+
+<a id="pin-copy-refusal-tells-history-apart"></a>
+### A pin-copies refusal names each copy's way out: a second pin is moved, history is marked rhizoid-records where it lives
+
+Status
+: open
+
+Note
+: From orchestration via the Top, 2026-12-04: rhizoid-bump refuses walleye's osfact pin over research/walleye-bootimage/2026-12-02-proven-2/pack-0.31.0.sh.txt:3 (beside device.toml:459), and surya-lab's lpoco-attended pin over procedures/attended-session.rs:20. Looked first (v0.3.15): the mechanism exists. pin-copies-skip-records (v0.3.7, #45) skips any file the follower's own .gitattributes marks rhizoid-records. google-walleye-lab marks data/** and docs/** but not research/**, and surya-lab has no .gitattributes. surya's line 20 is a real second pin: the rust-script header's lpoco-attended tag beside its steps crate (orchestration's attended-pin-is-one-pin), so it is surya's to move. The sign is rhizoid's: bump.rs:153 says only 'move every copy to one place, then bump', so a follower with dated history is told to edit its history. Wanted: the refusal, and status's pin-copies line, list each copy's file:line and say both ways: a second pin is moved to the pin file, or history is marked (PATH rhizoid-records in that repository's .gitattributes). Rejected: rhizoid skipping research/ by name, or a history list in the graph. Decision 2026-11-23-every-pin-one-pushed-mover (5) keeps the mark where the files live, with no list in rhizoid or the graph. Followers' lines (walleye: research/** rhizoid-records) are each lab's own change, filed for them by orchestration. Proof: a fixture with one copy in an unmarked dated file, where the refusal names the file:line and the mark line.
+
+Opened
+: 2026-12-04
+
+Rank
+: 1
+
+
+<a id="assemble-carries-sibling-topic-resolutions"></a>
+### rhizoid assemble carries a resolution for sibling topics that change neighbouring lines of one board file, with no topic remade
+
+Status
+: open
+
+Note
+: From linux-phone-oco docs row rhizoid-assemble-carries-sibling-board-topic-resolutions (docs #1265), raised by walleye's coordinator: topic/walleye-ufs had to be remade and force-pushed (old tip archive/walleye-ufs-154117b633db, google-walleye-lab #1864) because it met the panel and touch topics in the board file. topic/walleye-nfc and topic/walleye-modem both append at its end and will meet it before NFC and the modem join the proven base. What exists (v0.3.15): assemble merges with rerere on and marks an entry rerere-resolved when a recorded resolution replays (git_cli.rs share_rerere, rhizoid's home). Not known yet: why the ufs case needed a remade topic, whether no resolution was recorded, the record was not where assemble ran, or the resolution was never carried with the list. The builder reads google-walleye-lab #1864 first. Proof (docs' row): rhizoid's test, failing first: two topics appending at the same board file's end assemble with the recorded resolution, without a force-pushed topic.
+
+Opened
+: 2026-12-04
+
+Rank
+: 3
