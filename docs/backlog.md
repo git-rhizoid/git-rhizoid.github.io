@@ -591,3 +591,19 @@ Opened
 
 Rank
 : 4
+
+
+<a id="bump-push-rejection-ends-one-pin"></a>
+### A push GitHub rejects ends that one pin's bump, named with git's reason, and the run goes on to the other pins
+
+Status
+: open
+
+Note
+: Seen 2026-12-04 (rhizoid-bump.service on the lab host, run 04:58:56-05:17:11 CET): pushing rhizoid/bump/lpoco-bringup-0.60.0 to google-walleye-lab got '! [remote rejected] ... (failed)', and the unit exited 1 ('Failed to start'), where decision 2026-11-23-every-pin-one-pushed-mover has a run end 0 past standing refusals and leave a failed pin as its own report. Why GitHub rejected it is not known yet (a ruleset, a workflow-file push without the scope, or a transient failure); git said only '(failed)'. The same run read osfact as pinned 0.38.0, latest 0.39.0, refused over device.toml:498 (walleye's research/ copies are no longer counted). lpoco-lab 0.60.0 is breaking (see bump-runs-a-source-migration), and walleye moves it by hand this once. Wanted: a rejected push is that pin's state (push-rejected, with git's whole stderr) and the run continues and exits as for a refusal. Proof: a fixture remote with a pre-receive hook that rejects one branch; the other pin lands and the run exits 0.
+
+Opened
+: 2026-12-04
+
+Rank
+: 11
