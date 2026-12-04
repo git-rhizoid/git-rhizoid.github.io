@@ -446,7 +446,7 @@ Opened
 : 2026-12-02
 
 Rank
-: 5
+: 6
 
 
 <a id="integration-follows-releases"></a>
@@ -462,7 +462,7 @@ Opened
 : 2026-12-02
 
 Rank
-: 6
+: 7
 
 
 <a id="bump-follows-assembled-tags"></a>
@@ -478,7 +478,7 @@ Opened
 : 2026-12-02
 
 Rank
-: 7
+: 8
 
 
 <a id="carried-topic-names-its-rejection"></a>
@@ -494,7 +494,7 @@ Opened
 : 2026-12-02
 
 Rank
-: 8
+: 9
 
 
 <a id="send-back-as-pull-request"></a>
@@ -510,7 +510,7 @@ Opened
 : 2026-12-02
 
 Rank
-: 9
+: 10
 
 
 <a id="follow-lays-base-in-folder"></a>
@@ -558,7 +558,7 @@ Opened
 : 2026-12-04
 
 Rank
-: 4
+: 5
 
 
 <a id="bump-names-the-revision-it-read"></a>
@@ -575,3 +575,19 @@ Opened
 
 Rank
 : 3
+
+
+<a id="bump-runs-a-source-migration"></a>
+### bump carries a breaking release: the source's own migration, declared on the edge, runs in the bumped worktree before the gate
+
+Status
+: open
+
+Note
+: Seen 2026-12-04 (orchestration via the Top): lpoco-lab 0.60.0 renamed [install.lease] in device.toml, a breaking manifest change. walleye's check (its pinned lpoco-lab and the newest both read device.toml) refused every PR, and rhizoid could not move the pins, because a bump only rewrites the version. So one walleye builder PR moved both pins (lpoco-lab and osfact 0.39.0) by hand with the rename, on orchestration's word, as a one-time exception to 'only rhizoid moves pins'. Each breaking release of a source will bring the same exception back. Proposed (for the builder to look around first): a [[tool]] edge may name migrate = argv, as it names gate; bump now runs it in the bumped worktree after writing the new version and before the gate, so the content change and the pin land in one commit through the follower's checks, and a failing migration leaves a draft PR as a failing gate does. The migration is the source's to ship (e.g. a lpoco-lab subcommand that rewrites the manifest), not rhizoid's to know. Proof: a fixture whose source's new release renames a key, where bump now with migrate moves the pin and the key in one commit and the gate passes.
+
+Opened
+: 2026-12-04
+
+Rank
+: 4
