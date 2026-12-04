@@ -50,3 +50,4 @@
 {"id":"g-20261204-030245","at":"2026-12-04T03:02:45Z","by":"mll","kind":"docs","summary":"Backlog: pin-copy refusal tells history apart (1); assemble sibling resolutions (3)"}
 {"id":"g-20261204-030418","at":"2026-12-04T03:04:18Z","by":"mll","kind":"docs","summary":"Backlog: pin copies are not comment-aware; bump names what it read (3)"}
 {"id":"g-20261204-040621","at":"2026-12-04T04:06:21Z","by":"mll","kind":"docs","summary":"bump-names-the-revision-it-read: the 0.38.0 read predated the 0.39.0 tag"}
+{"id":"g-20261204-040726","at":"2026-12-04T04:07:26Z","by":"mll","kind":"docs","summary":"Backlog bump-runs-a-source-migration, rank 4: lpoco-lab 0.60.0's rename"}
