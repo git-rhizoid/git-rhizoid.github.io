@@ -52,3 +52,4 @@
 {"id":"g-20261204-040621","at":"2026-12-04T04:06:21Z","by":"mll","kind":"docs","summary":"bump-names-the-revision-it-read: the 0.38.0 read predated the 0.39.0 tag"}
 {"id":"g-20261204-040726","at":"2026-12-04T04:07:26Z","by":"mll","kind":"docs","summary":"Backlog bump-runs-a-source-migration, rank 4: lpoco-lab 0.60.0's rename"}
 {"id":"g-20261204-041732","at":"2026-12-04T04:17:32Z","by":"mll","kind":"docs","summary":"Backlog bump-push-rejection-ends-one-pin: a rejected push failed the whole run"}
+{"id":"g-20261207-052508","at":"2026-12-07T05:25:08Z","by":"tad update-pins","kind":"build","summary":"tad 0.8.0: the pin moved, the data and documents re-rendered"}
