@@ -607,3 +607,35 @@ Opened
 
 Rank
 : 11
+
+
+<a id="pin-kind-submodule-gitlink"></a>
+### A pin kind for a git submodule: the gitlink at a path, read by status and moved by bump to a tag's commit
+
+Status
+: open
+
+Note
+: Raised 2026-12-08 by the builder ra-fork-submodule (grenudi/rust-lowering-chains-lensed): it consumes a new cutting grenudi/rust-analyzer as a shallow git submodule pinned by its gitlink. On v0.3.15, a [[tool]] pin is only a TOML key or a line in a file, so status cannot read that pin and bump cannot move it. Wanted: a pin kind naming a submodule path; status reads the gitlink (git ls-tree at the graph's revision) and names the tag it points at; bump moves it to the newest tag's commit (git update-index --cacheinfo 160000, .gitmodules unchanged) in one commit through the follower's checks; pin-copies looks for the tag name as it does today. Proof: a fixture follower with a submodule at a cut tag that bump moves to the next one.
+
+Opened
+: 2026-12-08
+
+Rank
+: 12
+
+
+<a id="cuttings-take-dated-release-tags"></a>
+### A cutting tracks a source whose releases are dated tags (2026-12-07), not dot-separated version numbers
+
+Status
+: open
+
+Note
+: Raised 2026-12-08 by the builder ra-fork-submodule: rust-lang/rust-analyzer tags its releases by date (2026-12-07). rhizoid v0.3.15's cut_order parses a release as dot-separated numbers, so such a release cannot be cut-tagged (RELEASE-cut.N) or ordered. Wanted: an edge names how its releases order (a tag pattern; dates YYYY-MM-DD compare as dotted numbers once read with - as the separator), and cut tags, status and bump all use it. Proof: rhizoid add rust-lang/rust-analyzer in branch mode, refresh to a dated release, and a cut tag 2026-12-07-cut.1 that status reads as current.
+
+Opened
+: 2026-12-08
+
+Rank
+: 13
