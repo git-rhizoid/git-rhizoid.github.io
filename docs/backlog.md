@@ -655,3 +655,19 @@ Opened
 
 Rank
 : 14
+
+
+<a id="use-tag-restores-cargo-lock"></a>
+### use-tag leaves Cargo.lock as it was before use-worktree, so cargo --locked passes right after it
+
+Status
+: open
+
+Note
+: Seen 2026-12-08 by the builder ra-fork-submodule (grenudi/rust-lowering-chains-lensed #6, first user of v0.3.16's use-worktree): after rhizoid use-tag grenudi/rust-analyzer, Cargo.lock still names the worktree path, so cargo --locked refuses until some cargo command relocks. The README says Cargo.lock changes while the patch is on, but use-tag removes only its [patch] section. Wanted: use-tag also gives Cargo.lock back as the pinned tag resolves it (e.g. use-worktree keeps the lock it found and use-tag puts it back when the pin is unchanged, else cargo update -p for the patched packages), and status names a lock that still points at a worktree. Proof: the use-worktree loop test ends with cargo build --locked passing after use-tag. Source: report b-rlcl-rfs2--builder--rust-lowering-chains-lensed--ra-fork-submodule-report.md (Top's notes).
+
+Opened
+: 2026-12-08
+
+Rank
+: 15
