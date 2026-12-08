@@ -718,3 +718,15 @@ Entry date
 
 Done
 : The author's words, 2026-12-08, relayed by the Top, answering 'Resume rhizoid's lane for its two missing features?': "Yes, resume it". The lane is resumed for exactly these two, in rank order: cuttings-take-dated-release-tags (13), then consumer-builds-against-cutting-worktree (14). Their first user is grenudi/rust-analyzer, the cutting grenudi/rust-lowering-chains-lensed takes (its item ra-fork-submodule). One builder at medium effort; landed, released, read back; the release's version goes to that lane's owner so its Cargo pin moves onto the cutting through rhizoid. The rest of the lane stays paused.
+
+---
+
+
+<a id="2026-12-08-dated-release-cut-tags"></a>
+### Cuttings take dated release tags: built test first, as decision 2026-12-08-a-dated-release-is-its-numbers
+
+Entry date
+: 2026-12-08
+
+Done
+: git-rhizoid-builder built backlog row cuttings-take-dated-release-tags in rhizoid: a failing CLI test first (a fixture upstream tagged 2026-11-30, 2026-12-07 and a rolling nightly; import, update now, then status), then one reading of a release's numbers for dots or a date's dashes. update now tags the patch tip 2026-12-07-cut.1 and status reads a follower pinned at it as current.
