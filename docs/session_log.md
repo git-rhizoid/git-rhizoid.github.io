@@ -706,3 +706,15 @@ Considered
 
 Rejected
 : Landing the CI pin first: its CI would run v0.32.0's test-follow against a follow that did not yet know a base folder.
+
+---
+
+
+<a id="2026-12-08-lane-resumed-for-two"></a>
+### The author resumes rhizoid's lane for two items: cuttings-take-dated-release-tags, then consumer-builds-against-cutting-worktree
+
+Entry date
+: 2026-12-08
+
+Done
+: The author's words, 2026-12-08, relayed by the Top, answering 'Resume rhizoid's lane for its two missing features?': "Yes, resume it". The lane is resumed for exactly these two, in rank order: cuttings-take-dated-release-tags (13), then consumer-builds-against-cutting-worktree (14). Their first user is grenudi/rust-analyzer, the cutting grenudi/rust-lowering-chains-lensed takes (its item ra-fork-submodule). One builder at medium effort; landed, released, read back; the release's version goes to that lane's owner so its Cargo pin moves onto the cutting through rhizoid. The rest of the lane stays paused.
