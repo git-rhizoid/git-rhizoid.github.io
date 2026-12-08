@@ -232,3 +232,25 @@ Rejected
 
 About
 : follow
+
+
+<a id="2026-12-08-a-dated-release-is-its-numbers"></a>
+### 2026-12-08-a-dated-release-is-its-numbers
+
+Date
+: 2026-12-08
+
+Brief
+: A release named by its date (2026-12-07) is read as the numbers 2026, 12, 7: cut tags, status and bump order it with no field on the edge.
+
+Decision
+: rhizoid reads a release as whole numbers with one separator through it: dots (0.43.0), or dashes for a release named by its date (2026-12-07). One reading (text::release_parts) serves release_number and cut_order, so a cutting's CutTag step names its cut 2026-12-07-cut.1, and status and bump order cuts by release, then N, as before. A mix of separators (1.1-rc1) is no release, as a release candidate was not before. A source whose releases carry no prefix is a cutting with cut_tags = "" and a [[tool]] with tag_prefix = "" and tag_suffix = "-cut.N".
+
+Why
+: The backlog row cuttings-take-dated-release-tags asked for an edge to name how its releases order. Looking at the tags, a release's own text already says it: a YYYY-MM-DD date compares correctly as three numbers once read with - as the separator, and no dotted release has a dash between its numbers. A field would be one more thing to set right on every edge for no case it decides that the text does not.
+
+Rejected
+: A field on the [[fork]] and [[tool]] edges naming the separator or a tag pattern (the row's first idea): nothing it would decide that the release's text does not, and a second place to get wrong. Parsing dates as dates (chrono): a dependency for an order plain numbers already give. Accepting either separator anywhere in one release: 1.1-2 would read as a release, and 1.1-rc1's rc would hang on whether 'rc1' parses.
+
+About
+: cuttings
