@@ -671,3 +671,19 @@ Opened
 
 Rank
 : 15
+
+
+<a id="changelog-without-a-template"></a>
+### release-plz writes rhizoid's changelogs in its own form: no cliff.toml, no User-Facing footer
+
+Status
+: open
+
+Note
+: Taken from argenv's decision 2026-12-08-changelog-without-a-template (grenudi/argenv #64, ff6a9e7), sent by argenv's lane owner for the author's wish that changelogs be simple and alike across our repositories. In rhizoid: delete cliff.toml (a copy of argenv's since the first commit) and changelog_config from release-plz.toml; drop the User-Facing footer from CONTRIBUTING.md (about line 37) and AGENTS.md (line 36); the root CHANGELOG.md becomes a pointer to crates/rhizoid-cli/CHANGELOG.md, which carries rhizoid-core through changelog_include. Unlike argenv, rhizoid's tag v{{ version }} did match the template's tag_pattern v[0-9]*; check the next release PR's changelog section reads its range from the last vX.Y.Z tag. Proof: the next release PR's changelog is release-plz's own form with the right commits. Waits for the lane to resume (paused 2026-12-06).
+
+Opened
+: 2026-12-08
+
+Rank
+: 16
