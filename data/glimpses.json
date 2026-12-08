@@ -54,3 +54,4 @@
 {"id":"g-20261204-041732","at":"2026-12-04T04:17:32Z","by":"mll","kind":"docs","summary":"Backlog bump-push-rejection-ends-one-pin: a rejected push failed the whole run"}
 {"id":"g-20261207-052508","at":"2026-12-07T05:25:08Z","by":"tad update-pins","kind":"build","summary":"tad 0.8.0: the pin moved, the data and documents re-rendered"}
 {"id":"g-20261208-123943","at":"2026-12-08T12:39:43Z","by":"mll","kind":"docs","summary":"Backlog: submodule gitlink pin kind (12); cuttings take dated tags (13)"}
+{"id":"g-20261208-125027","at":"2026-12-08T12:50:27Z","by":"mll","kind":"docs","summary":"Backlog consumer-builds-against-cutting-worktree (14): a local Cargo patch"}

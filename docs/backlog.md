@@ -639,3 +639,19 @@ Opened
 
 Rank
 : 13
+
+
+<a id="consumer-builds-against-cutting-worktree"></a>
+### A consumer builds against a cutting's worktree before a cut tag exists: a local Cargo patch that rhizoid writes, status reads, and the commit never carries
+
+Status
+: open
+
+Note
+: Raised 2026-12-08 by the builder ra-fork-submodule (grenudi/rust-lowering-chains-lensed), which consumes the cutting grenudi/rust-analyzer as a Cargo git tag that rhizoid writes. For a live edit loop it needs to build against the cutting's worktree (AGENT_WORKTREES/rust-analyzer/rhizoid/NAME) before any cut tag exists. On v0.3.15, rhizoid makes worktrees (assemble, cuttings) but says nothing about how a consumer points its build at one. Wanted: a verb that writes, and one that removes, a [patch."https://github.com/grenudi/rust-analyzer"] path override in the consumer's .cargo/config.toml (Cargo reads [patch] from config since 1.56), kept out of the commit (the consumer's .gitignore or .git/info/exclude). status shows a live override as its own state (patched-to-worktree), never current, so nothing lands while one is in place. Proof: a fixture consumer built against a worktree change, with status naming the override; after removal, bump moves the Cargo tag to the cut tag made from that change.
+
+Opened
+: 2026-12-08
+
+Rank
+: 14
