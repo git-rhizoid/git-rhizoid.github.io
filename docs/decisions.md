@@ -254,3 +254,25 @@ Rejected
 
 About
 : cuttings
+
+
+<a id="2026-12-08-a-consumer-builds-against-a-worktree-by-a-local-patch"></a>
+### 2026-12-08-a-consumer-builds-against-a-worktree-by-a-local-patch
+
+Date
+: 2026-12-08
+
+Brief
+: A consumer builds against a cutting's worktree through a Cargo [patch] in its own uncommitted .cargo/config.toml, written by rhizoid use-worktree and taken out by rhizoid use-tag; status says patched-to-worktree and bump moves nothing meanwhile.
+
+Decision
+: rhizoid use-worktree MODULE DIR [--repo DIR] reads, from the pin files of the graph's [[tool]] edges whose source is MODULE, the packages the consumer takes from MODULE by git; asks cargo metadata --no-deps where each is in DIR; and writes one marked part, [patch."URL"] with each package { path = ... }, to the checkout's .cargo/config.toml (Cargo reads [patch] from config since 1.56, source cargo-patch-in-config). The file is kept out of commits: ignored already, or named in the clone's info/exclude; a checkout that tracks its .cargo/config.toml is refused. rhizoid use-tag MODULE takes out only that part (the file goes when nothing else is in it). status reads the .cargo/config.toml of every checkout of a follower (its clone and the clone's worktrees): any [patch] of a tool's source, rhizoid's or written by hand, makes that tool pin patched-to-worktree, a verdict of its own that is drift and never current. bump now refuses such a pin as a standing reason, as it does pin-copies. Building against the patch rewrites Cargo.lock, which is why nothing lands while it is in place.
+
+Why
+: The consumer needs a live edit loop on the cutting before a cut tag exists; Cargo's own override needs no change to the committed manifest, so the pin stays what bump moves. Reading the config as TOML in status catches an override however it was written; refusing a tracked config keeps the promise that the override is never committed.
+
+Rejected
+: Verb names: patch and unpatch (rhizoid's patches already means a cutting's patch branch), override (Cargo's word for a different thing, path overrides in paths = [...]), assemble --done style flags on one verb (two acts, two verbs read plainer). A path dependency written into Cargo.toml itself: it would be committed and move the pin bump owns. [paths] overrides in config: Cargo deprecates them for anything but same-version fixes and they warn. Writing to a tracked config with git update-index --skip-worktree: a hidden local state that a pull or a stash undoes. Leaving bump free while an override is in place: a bump would land a pin the consumer was not building against.
+
+About
+: cuttings

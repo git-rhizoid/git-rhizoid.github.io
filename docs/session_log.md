@@ -730,3 +730,15 @@ Entry date
 
 Done
 : git-rhizoid-builder built backlog row cuttings-take-dated-release-tags in rhizoid: a failing CLI test first (a fixture upstream tagged 2026-11-30, 2026-12-07 and a rolling nightly; import, update now, then status), then one reading of a release's numbers for dots or a date's dashes. update now tags the patch tip 2026-12-07-cut.1 and status reads a follower pinned at it as current.
+
+---
+
+
+<a id="2026-12-08-consumer-builds-against-worktree"></a>
+### A consumer builds against a cutting's worktree: rhizoid use-worktree and use-tag, as decision 2026-12-08-a-consumer-builds-against-a-worktree-by-a-local-patch
+
+Entry date
+: 2026-12-08
+
+Done
+: git-rhizoid-builder built backlog row consumer-builds-against-cutting-worktree in rhizoid, test first: a fixture cutting (a workspace, crate greet, cut 1.0.0-cut.1) and a consumer pinning it by a Cargo git tag. cargo run says the tag's word; after use-worktree it says the worktree's change, .cargo/ stays out of git, status says patched-to-worktree naming the worktree's folder, and bump now refuses the pin. The change is cut 1.0.0-cut.2; after use-tag the consumer is back on its tag, status says behind, and bump now moves the Cargo tag to 1.0.0-cut.2.
