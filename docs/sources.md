@@ -377,3 +377,13 @@ Author
 
 Cited by
 : [Reference edge](concepts.md#reference-edge)
+
+
+<a id="cargo-patch-in-config"></a>
+### The Cargo Book: Overriding Dependencies - [patch] in .cargo/config.toml (stable since Cargo 1.56)
+
+Url
+: https://doc.rust-lang.org/cargo/reference/overriding-dependencies.html
+
+Author
+: The Cargo team
