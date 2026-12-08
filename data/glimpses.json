@@ -59,3 +59,4 @@
 {"id":"g-20261208-130542","at":"2026-12-08T13:05:42Z","by":"git-rhizoid-builder","kind":"docs","summary":"decide: a dated release (2026-12-07) is read as its numbers; built in rhizoid #67","advances":"backlog:cuttings-take-dated-release-tags"}
 {"id":"g-20261208-131301","at":"2026-12-08T13:13:01Z","by":"git-rhizoid-builder","kind":"docs","summary":"decide: a consumer builds against a cutting's worktree by a local Cargo patch","advances":"backlog:consumer-builds-against-cutting-worktree"}
 {"id":"g-20261208-131641","at":"2026-12-08T13:16:41Z","by":"git-rhizoid-builder","kind":"docs","summary":"done: both resumed rows, released in rhizoid v0.3.16","advances":"backlog:cuttings-take-dated-release-tags backlog:consumer-builds-against-cutting-worktree"}
+{"id":"g-20261208-134219","at":"2026-12-08T13:42:19Z","by":"mll","kind":"docs","summary":"Backlog use-tag-restores-cargo-lock (15): the lock keeps the worktree path"}
