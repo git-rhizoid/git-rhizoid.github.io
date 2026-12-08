@@ -742,3 +742,15 @@ Entry date
 
 Done
 : git-rhizoid-builder built backlog row consumer-builds-against-cutting-worktree in rhizoid, test first: a fixture cutting (a workspace, crate greet, cut 1.0.0-cut.1) and a consumer pinning it by a Cargo git tag. cargo run says the tag's word; after use-worktree it says the worktree's change, .cargo/ stays out of git, status says patched-to-worktree naming the worktree's folder, and bump now refuses the pin. The change is cut 1.0.0-cut.2; after use-tag the consumer is back on its tag, status says behind, and bump now moves the Cargo tag to 1.0.0-cut.2.
+
+---
+
+
+<a id="2026-12-08-two-rows-released"></a>
+### rhizoid v0.3.16 holds both rows of the resumed lane: dated cut tags (#67) and use-worktree / use-tag (#68)
+
+Entry date
+: 2026-12-08
+
+Done
+: git-rhizoid-builder landed cuttings-take-dated-release-tags (rhizoid #67, design log #75) and consumer-builds-against-cutting-worktree (rhizoid #68, design log #76), released as rhizoid v0.3.16 (release PR #66), and marked both rows done. Seen while looking: rust-lang/rust-analyzer also tags re-spins as 2026-08-17.1 - a mix of separators, read as no release, so a cut is named after the plain date under it.

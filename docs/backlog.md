@@ -629,7 +629,7 @@ Rank
 ### A cutting tracks a source whose releases are dated tags (2026-12-07), not dot-separated version numbers
 
 Status
-: open
+: done
 
 Note
 : Raised 2026-12-08 by the builder ra-fork-submodule: rust-lang/rust-analyzer tags its releases by date (2026-12-07). rhizoid v0.3.15's cut_order parses a release as dot-separated numbers, so such a release cannot be cut-tagged (RELEASE-cut.N) or ordered. Wanted: an edge names how its releases order (a tag pattern; dates YYYY-MM-DD compare as dotted numbers once read with - as the separator), and cut tags, status and bump all use it. Proof: rhizoid add rust-lang/rust-analyzer in branch mode, refresh to a dated release, and a cut tag 2026-12-07-cut.1 that status reads as current.
@@ -645,7 +645,7 @@ Rank
 ### A consumer builds against a cutting's worktree before a cut tag exists: a local Cargo patch that rhizoid writes, status reads, and the commit never carries
 
 Status
-: open
+: done
 
 Note
 : Raised 2026-12-08 by the builder ra-fork-submodule (grenudi/rust-lowering-chains-lensed), which consumes the cutting grenudi/rust-analyzer as a Cargo git tag that rhizoid writes. For a live edit loop it needs to build against the cutting's worktree (AGENT_WORKTREES/rust-analyzer/rhizoid/NAME) before any cut tag exists. On v0.3.15, rhizoid makes worktrees (assemble, cuttings) but says nothing about how a consumer points its build at one. Wanted: a verb that writes, and one that removes, a [patch."https://github.com/grenudi/rust-analyzer"] path override in the consumer's .cargo/config.toml (Cargo reads [patch] from config since 1.56), kept out of the commit (the consumer's .gitignore or .git/info/exclude). status shows a live override as its own state (patched-to-worktree), never current, so nothing lands while one is in place. Proof: a fixture consumer built against a worktree change, with status naming the override; after removal, bump moves the Cargo tag to the cut tag made from that change.
