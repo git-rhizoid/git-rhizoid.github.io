@@ -838,3 +838,15 @@ Entry date
 
 Done
 : git-rhizoid-builder landed follow-agrees-with-idealkb-036 (rhizoid #80), released as v0.3.20 (#81), tag read back at b7bb1b8. idealkb 0.36 made follow.sh write the pin's first line naming the schema of the release it names (#:schema https://raw.githubusercontent.com/ORIGIN/vVERSION/schema/idealkb.schema.json) when the source has an origin, any other #:schema line taken out; rhizoid follow now does the same, byte for byte. idealkb was not off: its own test-follow.sh asks for it. The Makefile pins IDEALKB_VERSION := 0.36.1, and make land-check passes with it, idealkb's test-follow.sh run with rhizoid standing in.
+
+---
+
+
+<a id="2026-12-09-follow-agrees-covers-schema-lines"></a>
+### rhizoid follow names the schema only in idealkb.toml from a GitHub source, as idealkb 0.36.2; released as v0.3.21
+
+Entry date
+: 2026-12-09
+
+Done
+: git-rhizoid-builder landed follow-agrees-covers-schema-lines (rhizoid #83, by the local route), released as v0.3.21 (#84), tag read back at 6bd4300 = origin/main. idealkb 0.36.2's follow.sh writes the #:schema line only when the pin file is idealkb.toml and the source's origin URL holds github.com; rhizoid follow now does the same, and name_schema lost its unreachable empty-pin branch. follow_agrees gained ten scenarios compared byte for byte with follow.sh: schema lines first and further down, one already naming the release, a pin without a final newline, first follows from GitHub and from Codeberg, an scp-style GitHub origin, a pin file other than idealkb.toml, an origin on Codeberg, and hosts that only look like github.com (github.example.org, githubXcom). The programmer review found no disagreement; its two test gaps (the scp form not pinned, no near-miss host) were closed before landing. The Makefile pins IDEALKB_VERSION := 0.36.2; rhizoid-bump's #82, failing alone, was closed as superseded.

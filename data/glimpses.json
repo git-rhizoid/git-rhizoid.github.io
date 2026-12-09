@@ -70,3 +70,4 @@
 {"id":"g-20261209-025440","at":"2026-12-09T02:54:40Z","by":"mll","kind":"docs","summary":"changelog-without-a-template and follow-agrees-with-idealkb-036 done: v0.3.20"}
 {"id":"g-20261209-025728","at":"2026-12-09T02:57:28Z","by":"mll","kind":"docs","summary":"Backlog follow-agrees-covers-schema-lines (20): #80 review"}
 {"id":"g-20261209-030419","at":"2026-12-09T03:04:19Z","by":"mll","kind":"docs","summary":"Row follow-agrees-covers-schema-lines: match idealkb 0.36.2"}
+{"id":"g-20261209-095932","at":"2026-12-09T09:59:32Z","by":"mll","kind":"docs","summary":"follow-agrees-covers-schema-lines done: rhizoid #83, released v0.3.21"}
