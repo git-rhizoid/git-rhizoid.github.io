@@ -21,11 +21,6 @@ Markdown site, published here at the org's own root URL.
 The data is kept as plain JSON lines in `data/`, its tables declared in `tables.toml`, and checked, kept
 canonical and rendered by [tad](https://github.com/creation-guidelines/tad-engine), a released Rust tool.
 
-## Status
-No license has been chosen.
-
 ## Licence
 
-The site and the data are [CC-BY-SA-4.0](LICENSE-CC-BY-SA-4.0); the scripts that build and check them are MIT OR Apache-2.0
-([`LICENSE-MIT`](LICENSE-MIT), [`LICENSE-APACHE`](LICENSE-APACHE)). Each path's licence is in [`REUSE.toml`](REUSE.toml), and
-`bin/check-licences.sh` fails CI on a tracked file it does not cover.
+[0BSD](LICENSE).
