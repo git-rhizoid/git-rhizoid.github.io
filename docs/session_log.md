@@ -772,3 +772,21 @@ Considered
 
 Rejected
 : Both: a job of its own is a second list of checks, and land's local route runs on the host with neither rustup nor sudo, so the Makefile fetches both tools itself.
+
+---
+
+
+<a id="2026-12-09-use-tag-restores-cargo-lock"></a>
+### use-tag gives Cargo.lock back, so cargo --locked passes right after it; released as v0.3.18
+
+Entry date
+: 2026-12-09
+
+Done
+: git-rhizoid-builder landed use-tag-restores-cargo-lock (rhizoid #75, land --route local), released as v0.3.18 (#76), tag read back at 2d51c19. use-worktree keeps the workspace lock it found (cargo locate-project) and the pin manifests' text under the clone's git folder, once the override is written. use-tag gives the lock back whole when no pin moved and the lock changed only in the patched packages; otherwise it takes those packages' folder entries out of the current lock and lets cargo metadata resolve them again from their pins, keeping every other entry. A use-tag that failed at the lock runs again for the lock alone. status names each checkout with no override whose Cargo.lock still takes a Cargo tool pin's packages from a folder (tool-lock, patched-to-worktree). Seven use_worktree tests, the loop ending in cargo run --locked after use-tag.
+
+Considered
+: Restoring the kept lock whatever happened in between, and relocking a moved pin with cargo update -p.
+
+Rejected
+: The first loses lock changes made under the override (a review found it). cargo update -p cannot name a package whose lock entry is a path once the patch is out (seen in the test), so the folder entries are taken out and cargo resolves only them.
