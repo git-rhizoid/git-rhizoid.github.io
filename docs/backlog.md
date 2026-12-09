@@ -703,3 +703,19 @@ Opened
 
 Rank
 : 17
+
+
+<a id="checks-declared-once"></a>
+### rhizoid's checks are declared once, in a Makefile land-check that ci.yml only runs
+
+Status
+: open
+
+Note
+: From one-research's backlog item checks-declared-once (author's go 2026-12-09), asked by builder--ideal-agent--checks-declared-once; done already in ideal-agent #205, one-research #67, tad-engine, ideal-knowledge-base #154. In rhizoid: add a root Makefile whose land-check target runs ci.yml's 9 pull-request run steps in order (working-directory as cd DIR &&, cargo with --locked, tools such as the pinned idealkb installed under the cache, never ~/.local/bin, binaries under CARGO_TARGET_DIR); ci.yml keeps checkout and the toolchain action and runs only make land-check. pr-title.yml goes, since land checks titles itself. Proof: ideal-agent 0.3.110 checks-declared --root . --check prints nothing, make land-check passes, and it lands with land-local --route local. Recipe: checks-declared-once-for-owners.md in the Top's notes folder.
+
+Opened
+: 2026-12-09
+
+Rank
+: 18
