@@ -62,3 +62,4 @@
 {"id":"g-20261208-134219","at":"2026-12-08T13:42:19Z","by":"mll","kind":"docs","summary":"Backlog use-tag-restores-cargo-lock (15): the lock keeps the worktree path"}
 {"id":"g-20261208-193222","at":"2026-12-08T19:32:22Z","by":"mll","kind":"docs","summary":"Backlog changelog-without-a-template (16): argenv's changelog form"}
 {"id":"g-20261208-204901","at":"2026-12-08T20:49:01Z","by":"mll","kind":"docs","summary":"Backlog graph-and-lists-name-their-schema (17): data-schemas research"}
+{"id":"g-20261209-004241","at":"2026-12-09T00:42:41Z","by":"mll","kind":"docs","summary":"Backlog checks-declared-once (18): one land-check, ci.yml only runs it"}
