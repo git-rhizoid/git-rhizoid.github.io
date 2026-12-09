@@ -719,3 +719,19 @@ Opened
 
 Rank
 : 18
+
+
+<a id="follow-agrees-with-idealkb-036"></a>
+### rhizoid follow agrees with idealkb 0.36.x, so the conformance pin can move past 0.35.0
+
+Status
+: open
+
+Note
+: Seen 2026-12-09: bump PR git-rhizoid/rhizoid#73 (idealkb-follow-conformance 0.35.0 -> 0.36.1) failed the follow_agrees test (build, test, lint). The PR was closed because #74 moved the pin into the Makefile (IDEALKB_VERSION); docs' graph edge is asked of orchestration. Wanted: find what idealkb 0.36 changed in follow and bring rhizoid's follow to agree with it, or file the disagreement for idealkb's owner if 0.36 is the one that is off. Proof: make land-check passes with IDEALKB_VERSION := 0.36.1.
+
+Opened
+: 2026-12-09
+
+Rank
+: 19
