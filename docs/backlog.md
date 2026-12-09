@@ -751,3 +751,19 @@ Opened
 
 Rank
 : 19
+
+
+<a id="agents-md-owner-names-its-session"></a>
+### rhizoid's AGENTS.md Owner line names the owner's session title
+
+Status
+: open
+
+Note
+: Decision 2026-12-09-one-lasting-owner-per-project (ideal-agent v0.3.114), relayed by the Top: each repository's AGENTS.md Owner line gives the owner's session title, modelled on ideal-agent's line 3. rhizoid's owner session is lc-gr-o--lane-coordinator--git-rhizoid--owner. Add to rhizoid's line 3, after (signing as git-rhizoid-builder.RUN): its session titled lc-gr-o--lane-coordinator--git-rhizoid--owner (decision 2026-12-09-one-lasting-owner-per-project). Land it with the next rhizoid change; it needs no release of its own.
+
+Opened
+: 2026-12-09
+
+Rank
+: 20
