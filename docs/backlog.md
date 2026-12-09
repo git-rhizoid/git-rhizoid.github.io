@@ -735,3 +735,19 @@ Opened
 
 Rank
 : 19
+
+
+<a id="follow-agrees-covers-schema-lines"></a>
+### follow_agrees compares rhizoid with follow.sh on pins that hold a #:schema line or lack a final newline
+
+Status
+: open
+
+Note
+: From the after-landing review of git-rhizoid/rhizoid#80 (v0.3.20): rhizoid agreed byte for byte with idealkb 0.36.1's follow.sh in 11 of 12 hand-run cases (the twelfth, a backslash in an origin URL, cannot occur with a GitHub owner/repo). But crates/rhizoid-cli/tests/follow_agrees.rs has no scenario with an existing #:schema line or a missing trailing newline; only a unit test written from the shell's behaviour covers them, so a later idealkb change would go unseen. Wanted: those scenarios in follow_agrees. Also drop the unreachable kept.is_empty() branch in rhizoid-core follow.rs name_schema.
+
+Opened
+: 2026-12-09
+
+Rank
+: 20
