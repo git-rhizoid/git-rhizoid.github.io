@@ -738,16 +738,16 @@ Rank
 
 
 <a id="follow-agrees-covers-schema-lines"></a>
-### follow_agrees compares rhizoid with follow.sh on pins that hold a #:schema line or lack a final newline
+### rhizoid follow matches idealkb 0.36.2's schema line rule, and follow_agrees covers schema lines
 
 Status
 : open
 
 Note
-: From the after-landing review of git-rhizoid/rhizoid#80 (v0.3.20): rhizoid agreed byte for byte with idealkb 0.36.1's follow.sh in 11 of 12 hand-run cases (the twelfth, a backslash in an origin URL, cannot occur with a GitHub owner/repo). But crates/rhizoid-cli/tests/follow_agrees.rs has no scenario with an existing #:schema line or a missing trailing newline; only a unit test written from the shell's behaviour covers them, so a later idealkb change would go unseen. Wanted: those scenarios in follow_agrees. Also drop the unreachable kept.is_empty() branch in rhizoid-core follow.rs name_schema.
+: From the after-landing review of git-rhizoid/rhizoid#80 (v0.3.20). (1) idealkb v0.36.2 changed follow.sh: the #:schema line is written only when the pin file is idealkb.toml and the source's origin is on github.com; otherwise none, and an unchanged line is not duplicated. rhizoid's follow must match, or the next bump to 0.36.2 fails follow_agrees. (2) crates/rhizoid-cli/tests/follow_agrees.rs has no scenario with an existing #:schema line, a missing trailing newline, a pin file other than idealkb.toml, or a non-GitHub origin; add them, compared with follow.sh byte for byte. (3) Drop the unreachable kept.is_empty() branch in rhizoid-core follow.rs name_schema. Proof: make land-check passes with IDEALKB_VERSION := 0.36.2.
 
 Opened
 : 2026-12-09
 
 Rank
-: 20
+: 19
