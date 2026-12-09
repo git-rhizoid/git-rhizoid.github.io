@@ -693,7 +693,7 @@ Rank
 ### rhizoid.graph.toml and rhizoid.lists.toml name a schema generated from rhizoid's types
 
 Status
-: open
+: done
 
 Note
 : From ideal-agent's research data-schemas (grenudi/ideal-agent#197, merged); the author's go came 2026-12-08T20:48:20Z, relayed by the Top. Each project that writes data files generates the files' JSON Schema (draft-07) from its Rust types with schemars, commits it with a test that fails when the committed schema differs from the generated one, and names it on each file's first line by a raw GitHub URL at the producer's tag. In rhizoid: schemars 0.8 is already in the workspace (rhizoid-core module.rs derives JsonSchema for ModuleMetadata), so derive it for the graph's and lists' types, commit both schemas, and have rhizoid write and keep the first line naming the schema at the release's vX.Y.Z tag. Proof: the schema test, and a graph written by rhizoid that a draft-07 validator accepts against the named URL. Waits for the lane to resume (paused 2026-12-06).

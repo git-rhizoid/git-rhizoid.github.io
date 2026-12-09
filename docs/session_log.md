@@ -790,3 +790,21 @@ Considered
 
 Rejected
 : The first loses lock changes made under the override (a review found it). cargo update -p cannot name a package whose lock entry is a path once the patch is out (seen in the test), so the folder entries are taken out and cargo resolves only them.
+
+---
+
+
+<a id="2026-12-09-graph-and-lists-name-their-schema"></a>
+### The graph and list files name schemas generated from rhizoid's types; released as v0.3.19
+
+Entry date
+: 2026-12-09
+
+Done
+: git-rhizoid-builder landed graph-and-lists-name-their-schema (rhizoid #77, land --route local), released as v0.3.19 (#78), tag read back at d818035. schemars moved 0.8 to 1, as grenudi/schema-from-types v0.1.1 expects (tad 0.10.0 and idealkb 0.36.0 take it so). Graph and its edges and the list file's types derive JsonSchema; schema/rhizoid.graph.schema.json and schema/rhizoid.lists.schema.json are committed, held by schema_from_types::hold tests. A [[tool]] takes RawTool's schema with oneOf key/line; the lists schema carries the device alias, deprecated, never with name. A graph rhizoid writes (import, add, remove) names its schema on its first line at its release's tag. Tests: a written graph and every example validated by jsonschema draft-07; refusals agree between the types and the schema. Live: rhizoid v0.3.19 remove wrote a graph whose first line names .../v0.3.19/schema/rhizoid.graph.schema.json (served, same as the tag); ideal-agent schemas --check accepted it against that URL and refused it with an unknown key. rhizoid writes no list file, so only the example names that schema.
+
+Considered
+: Writing the line into a list file too; validating only with ideal-agent schemas.
+
+Rejected
+: rhizoid writes no list file: each user owns its own. A test in rhizoid with the jsonschema crate (dev-only, Rust 1.85, outside the MSRV build) keeps the proof in the repository.
