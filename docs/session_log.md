@@ -808,3 +808,33 @@ Considered
 
 Rejected
 : rhizoid writes no list file: each user owns its own. A test in rhizoid with the jsonschema crate (dev-only, Rust 1.85, outside the MSRV build) keeps the proof in the repository.
+
+---
+
+
+<a id="2026-12-09-changelog-without-a-template"></a>
+### release-plz writes rhizoid's changelog in its own form, counted from the last vX.Y.Z tag
+
+Entry date
+: 2026-12-09
+
+Done
+: git-rhizoid-builder landed changelog-without-a-template (rhizoid #79, land --route local): cliff.toml and changelog_config gone, the User-Facing footer out of CONTRIBUTING.md and AGENTS.md, the root CHANGELOG.md a pointer to crates/rhizoid-cli/CHANGELOG.md. Found and fixed why v0.3.16 to v0.3.19 listed every commit since the first: rhizoid-core had no git_tag_name, so release-plz (git_only) looked for rhizoid-core-vX.Y.Z, found none and took it for an initial release, and changelog_include carried that into rhizoid-cli's. rhizoid-core now reads its last release off v{{ version }} (no tag of its own). Checked with release-plz 0.4.3 update locally, then on the next release PR (#81, v0.3.20): release-plz's own form, compared v0.3.19...v0.3.20, one entry (#80). #79 itself touched no crate, so it brought no release of its own.
+
+Considered
+: Keeping cliff.toml with a fixed tag_pattern.
+
+Rejected
+: The template was not the cause (its tag_pattern matched v0.3.x); the missing tag name was, and argenv's decision drops the template anyway.
+
+---
+
+
+<a id="2026-12-09-follow-agrees-with-idealkb-036"></a>
+### rhizoid follow agrees with idealkb 0.36's follow.sh; released as v0.3.20
+
+Entry date
+: 2026-12-09
+
+Done
+: git-rhizoid-builder landed follow-agrees-with-idealkb-036 (rhizoid #80), released as v0.3.20 (#81), tag read back at b7bb1b8. idealkb 0.36 made follow.sh write the pin's first line naming the schema of the release it names (#:schema https://raw.githubusercontent.com/ORIGIN/vVERSION/schema/idealkb.schema.json) when the source has an origin, any other #:schema line taken out; rhizoid follow now does the same, byte for byte. idealkb was not off: its own test-follow.sh asks for it. The Makefile pins IDEALKB_VERSION := 0.36.1, and make land-check passes with it, idealkb's test-follow.sh run with rhizoid standing in.
