@@ -754,3 +754,21 @@ Entry date
 
 Done
 : git-rhizoid-builder landed cuttings-take-dated-release-tags (rhizoid #67, design log #75) and consumer-builds-against-cutting-worktree (rhizoid #68, design log #76), released as rhizoid v0.3.16 (release PR #66), and marked both rows done. Seen while looking: rust-lang/rust-analyzer also tags re-spins as 2026-08-17.1 - a mix of separators, read as no release, so a cut is named after the plain date under it.
+
+---
+
+
+<a id="2026-12-09-checks-declared-once"></a>
+### rhizoid's checks are declared once in make land-check, released as v0.3.17
+
+Entry date
+: 2026-12-09
+
+Done
+: git-rhizoid-builder landed checks-declared-once (rhizoid #74) by land --route local, Checked-with make land-check on the merged tree; released as v0.3.17 (#71), tag read back at dcfa2f7. land-check runs ci.yml's nine run steps in order; ci.yml is checkout, the toolchain action, the cache and make land-check; pr-title.yml is gone. mold 2.31.0 (shell.nix's version) and Rust 1.75.0 for the MSRV build are fetched sha256-pinned into ~/.cache/rhizoid/tools, laid out beside their folder and moved in whole; the idealkb v0.35.0 clone too. The idealkb pin moved from ci.yml's clone line to the Makefile's IDEALKB_VERSION line; the coordinator had the docs graph's [[tool]] edge changed (docs #1301).
+
+Considered
+: Keeping a second CI job on dtolnay/rust-toolchain@1.75.0 for the MSRV build; installing mold with apt as before.
+
+Rejected
+: Both: a job of its own is a second list of checks, and land's local route runs on the host with neither rustup nor sudo, so the Makefile fetches both tools itself.
