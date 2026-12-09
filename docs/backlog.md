@@ -767,19 +767,3 @@ Opened
 
 Rank
 : 20
-
-
-<a id="licence-said-once-0bsd"></a>
-### rhizoid and its design log are 0BSD, said once in LICENSE, with no SPDX lines or licence checks
-
-Status
-: open
-
-Note
-: Practice licence-said-once (software-engineering-canon #57), the author's ask and go of 2026-12-09, relayed by b-ia-zbe--builder--ideal-agent--zero-bsd-everywhere; recipe builder--ideal-agent--0bsd-everywhere-for-owners.md in the Top's notes folder. rhizoid: LICENSE-MIT and LICENSE-APACHE become one 0BSD LICENSE (byte for byte grenudi/one-research's), every Cargo.toml license = 0BSD, the 6 SPDX lines in 2 files go, REUSE.toml goes, bin/check-licences.sh and its Makefile target go, README licence section becomes [0BSD](LICENSE). git-rhizoid.github.io: the same, CC-BY-SA-4.0 goes too, 8 SPDX lines in 2 files, REUSE.toml, the check and its CI step. check-licences.sh is an idealkb generic file the pin job may lay back until idealkb releases its removal. Check: git grep SPDX lists nothing. Tell b-ia-zbe when on main.
-
-Opened
-: 2026-12-09
-
-Rank
-: 19
