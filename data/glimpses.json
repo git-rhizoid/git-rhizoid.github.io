@@ -66,3 +66,4 @@
 {"id":"g-20261209-021949","at":"2026-12-09T02:19:49Z","by":"mll","kind":"docs","summary":"Backlog follow-agrees-with-idealkb-036 (19): follow_agrees fails on 0.36"}
 {"id":"g-20261209-022158","at":"2026-12-09T02:21:58Z","by":"mll","kind":"docs","summary":"checks-declared-once done: rhizoid #74, released v0.3.17"}
 {"id":"g-20261209-023400","at":"2026-12-09T02:34:00Z","by":"mll","kind":"docs","summary":"use-tag-restores-cargo-lock done: rhizoid #75, released v0.3.18"}
+{"id":"g-20261209-024700","at":"2026-12-09T02:47:00Z","by":"mll","kind":"docs","summary":"graph-and-lists-name-their-schema done: rhizoid #77, released v0.3.19"}
