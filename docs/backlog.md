@@ -769,7 +769,7 @@ Rank
 : 20
 
 
-<a id="bump-moves-schema-line-pins"></a>
+<a id="bump-moves-schema-lines"></a>
 ### rhizoid bump tracks a device.toml's #:schema lpoco-lab line as a pin and moves it with lpoco-lab's release
 
 Status
