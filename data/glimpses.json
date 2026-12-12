@@ -74,3 +74,4 @@
 {"id":"g-20261209-121941","at":"2026-12-09T12:19:41Z","by":"mll","kind":"docs","summary":"Backlog agents-md-owner-names-its-session (20): owner's session title"}
 {"id":"g-20261209-135502","at":"2026-12-09T13:55:02Z","by":"mll","kind":"docs","summary":"Backlog: drop a row its owner lands elsewhere"}
 {"id":"g-20261209-135818","at":"2026-12-09T13:58:18Z","by":"git-rhizoid-builder.0bsd","kind":"chore","summary":"LICENSE"}
+{"id":"g-20261212-230153","at":"2026-12-12T23:01:53Z","by":"mll","kind":"docs","summary":"Backlog bump-moves-schema-line-pins (0): device.toml schema line"}

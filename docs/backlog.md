@@ -767,3 +767,19 @@ Opened
 
 Rank
 : 20
+
+
+<a id="bump-moves-schema-line-pins"></a>
+### rhizoid bump tracks a device.toml's #:schema lpoco-lab line as a pin and moves it with lpoco-lab's release
+
+Status
+: open
+
+Note
+: Upstream item rhizoid-schema-line-edge in linux-phone-oco/docs (docs #1337), from linux-phone-oco's orchestrator via the Top, 2026-12-13; ranked ahead of all other work. Seen: google-walleye-lab's device.toml first line names lpoco-lab's schema by version (0.60.0); rhizoid bump --only linux-phone-oco/google-walleye-lab lists no lpoco-lab pin, so it was moved by hand (docs #1336, 0.60.0 -> 0.60.5), against pins-by-rhizoid. Failing test first, in rhizoid's recipe test: with lpoco-lab's latest release newer than the #:schema line's version, rhizoid bump lists the follower's pin (kind schema-line) as behind, and bump now moves the line on a rhizoid/bump branch; for walleye's and surya's device.toml. Look first whether an existing line pin ([[tool]] with pin = device.toml and a line template holding {version} inside the URL) already does it - then the fix is docs' graph edge, for orchestration - or whether rhizoid needs a schema-line pin kind. Land with a release; tell the Top and the orchestrator its version.
+
+Opened
+: 2026-12-13
+
+Rank
+: 0
