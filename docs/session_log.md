@@ -850,3 +850,21 @@ Entry date
 
 Done
 : git-rhizoid-builder landed follow-agrees-covers-schema-lines (rhizoid #83, by the local route), released as v0.3.21 (#84), tag read back at 6bd4300 = origin/main. idealkb 0.36.2's follow.sh writes the #:schema line only when the pin file is idealkb.toml and the source's origin URL holds github.com; rhizoid follow now does the same, and name_schema lost its unreachable empty-pin branch. follow_agrees gained ten scenarios compared byte for byte with follow.sh: schema lines first and further down, one already naming the release, a pin without a final newline, first follows from GitHub and from Codeberg, an scp-style GitHub origin, a pin file other than idealkb.toml, an origin on Codeberg, and hosts that only look like github.com (github.example.org, githubXcom). The programmer review found no disagreement; its two test gaps (the scp form not pinned, no near-miss host) were closed before landing. The Makefile pins IDEALKB_VERSION := 0.36.2; rhizoid-bump's #82, failing alone, was closed as superseded.
+
+---
+
+
+<a id="2026-12-13-bump-moves-schema-lines"></a>
+### A device.toml #:schema line needs no new pin kind: a line pin already lists and moves it; proven by a recipe test
+
+Entry date
+: 2026-12-13
+
+Done
+: git-rhizoid-builder landed bump-moves-schema-lines as a test only (rhizoid #91, local route; no release is due, v0.3.21 stays). A [[tool]] with name lpoco-lab, source lab-tools, tag_prefix lpoco-lab-v, pin device.toml and line = the #:schema URL with {version} in it already lists the pin (kind tool) as behind and moves it on rhizoid/bump/lpoco-lab-VERSION; tried against the real clones with a copy of the docs graph (walleye 0.60.0 -> 0.60.5), and bump.rs now holds a recipe test for walleye shape (line first) and a surya shape. surya-lab has no #:schema line yet. The graph edge is docs' to add.
+
+Considered
+: a schema-line pin kind (rejected: the line pin already covers a version mid-line and its read-back refuses a second copy)
+
+Rejected
+: new code

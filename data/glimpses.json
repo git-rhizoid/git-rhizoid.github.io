@@ -76,3 +76,4 @@
 {"id":"g-20261209-135818","at":"2026-12-09T13:58:18Z","by":"git-rhizoid-builder.0bsd","kind":"chore","summary":"LICENSE"}
 {"id":"g-20261212-230153","at":"2026-12-12T23:01:53Z","by":"mll","kind":"docs","summary":"Backlog bump-moves-schema-line-pins (0): device.toml schema line"}
 {"id":"g-20261212-230314","at":"2026-12-12T23:03:14Z","by":"mll","kind":"docs","summary":"Backlog bump-moves-schema-lines: a shorter id, for its builder's name"}
+{"id":"g-20261212-230958","at":"2026-12-12T23:09:58Z","by":"mll","kind":"docs","summary":"Backlog bump-moves-schema-lines done: a line pin already moves the schema line"}
