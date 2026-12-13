@@ -789,7 +789,7 @@ Rank
 ### A [[tool]] edge also writes the commit under the tag it moves to, so a rev-and-version pin moves in one bump
 
 Status
-: open
+: done
 
 Note
 : Raised 2026-12-13 by b-lm-o--builder--lab-machine--owner (lab-machine decision 2026-12-13-land-pin-moves-by-rhizoid, lab-machine #278; a gate script writing rev was rejected as bending around the gap). lab.toml [tools.land] holds rev = commit and version = 0.3.123, both from grenudi/ideal-agent's annotated tag v0.3.123; graph.rs gives an edge one key or one line, and no way to turn a tag into the commit under it (peeled, not the tag object). Same reason docs' graph lists land, nfpm and shellcheck unpinned. Wanted: an edge field such as rev_key = tools.land.rev filled with the commit under the new tag, or a {commit} placeholder in value/line; status reads both and calls the pin behind if either differs. Failing test first in tests/bump.rs: a follower with rev and version at an older tag lists behind, and bump now moves both in one commit. Then the orchestrator lands the land edge in docs.
