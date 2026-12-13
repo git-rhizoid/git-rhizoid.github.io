@@ -799,3 +799,19 @@ Opened
 
 Rank
 : 0
+
+
+<a id="assemble-test-stays-steady"></a>
+### assemble's reference-tag refusal test passes every run, not only on a rerun
+
+Status
+: open
+
+Note
+: Seen 2026-12-13 by the builder of edge-writes-tag-commit (v0.4.0): crates/rhizoid-cli/tests/assemble.rs a_list_whose_base_or_entry_is_a_reference_tag_of_the_graph_is_refused failed once during make land-check on a parallel git init template copy, then passed on rerun; unrelated to that change. Wanted: find what the parallel runs share (a git template dir, HOME, a fixed temp path) and give each test its own, so land-check never needs a rerun. Proof: the test passes 50 runs in a row under cargo test's default parallelism.
+
+Opened
+: 2026-12-13
+
+Rank
+: 20
