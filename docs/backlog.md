@@ -815,3 +815,19 @@ Opened
 
 Rank
 : 20
+
+
+<a id="graph-names-its-rhizoid"></a>
+### A graph names the rhizoid it needs, so an older host refuses it by that name instead of an unknown field
+
+Status
+: open
+
+Note
+: Seen 2026-12-13 by b-lm-o--builder--lab-machine--owner: rhizoid's graph types deny unknown fields, so when v0.4.0 added rev_key, a graph using it breaks every host still on 0.3.21 with a parse error; lab-machine moved its host's rhizoid by hand first (lab-machine #279). Each new edge field repeats this. Wanted: the graph's top level names the least rhizoid it needs (e.g. requires = "0.4.0"), read before the edges, so an older rhizoid says which release to move to; rhizoid writes or checks it when a graph uses a field newer than it says; and a release that adds a graph field says in its notes that hosts move first. Ask docs' owner to add the line to rhizoid.graph.toml once released. Proof: a test where a graph requiring a newer rhizoid is refused naming the version, and one where a graph using rev_key without requires is flagged by check.
+
+Opened
+: 2026-12-13
+
+Rank
+: 1
