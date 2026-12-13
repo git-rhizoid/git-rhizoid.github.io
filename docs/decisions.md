@@ -276,3 +276,22 @@ Rejected
 
 About
 : cuttings
+
+
+<a id="2026-12-13-a-tool-edge-names-the-key-of-the-commit-under-its-tag"></a>
+### 2026-12-13-a-tool-edge-names-the-key-of-the-commit-under-its-tag
+
+Date
+: 2026-12-13
+
+Brief
+: A [[tool]] edge may name rev_key beside key: a second key of the pin file holding the commit the newest tag peels to, read by status and bump and moved with the version in one commit.
+
+Decision
+: [[tool]] gains rev_key (a dotted key, as key is), valid only with key and never the same key. The newest release's tag is peeled with git rev-parse refs/tags/TAG^{commit} in the source's clone (Repos::tag_commit), so an annotated tag gives its commit, not the tag object. status and bump read both values; a pin is current only when the version is the newest release and the rev is exactly that commit, else behind (the status detail names both revs; bump lists pinned_rev and latest_rev). bump now edits the version as before, then the rev by the same one-quoted-value, read-back-alone rule, in one commit on rhizoid/bump/NAME-VERSION; a version current with its rev behind moves the rev alone on NAME-VERSION-rev with its own title; a file naming no rev is refused naming the key. pin-copies is unchanged: it looks for the tag name, which a commit hash never is. Released as v0.4.0 (rhizoid #93). lab-machine's land edge: key tools.land.version, rev_key tools.land.rev, tag_prefix v, source grenudi/ideal-agent; docs' pins entry must drop land from unpinned.
+
+Why
+: The canon's kiss and one way: the edge already reads a pin by key; the second key is the same reading again, reusing the quoted-value edit and its read-back, with no new template syntax. Case: lab-machine lab.toml [tools.land] rev and version of grenudi/ideal-agent v0.3.123 (backlog edge-writes-tag-commit).
+
+Rejected
+: A {commit} placeholder in value or line: a line or value is one place, and lab.toml holds rev and version as two keys, so one template cannot reach both; it would also need a second edit path. A gate script that writes rev: bends around the gap, leaves the pin half-read by status. Comparing the tag object: an annotated tag's object is not the commit pinned.

@@ -78,3 +78,4 @@
 {"id":"g-20261212-230314","at":"2026-12-12T23:03:14Z","by":"mll","kind":"docs","summary":"Backlog bump-moves-schema-lines: a shorter id, for its builder's name"}
 {"id":"g-20261212-230958","at":"2026-12-12T23:09:58Z","by":"mll","kind":"docs","summary":"Backlog bump-moves-schema-lines done: a line pin already moves the schema line"}
 {"id":"g-20261213-174113","at":"2026-12-13T17:41:13Z","by":"mll","kind":"docs","summary":"Backlog edge-writes-tag-commit (0): rev and version move together"}
+{"id":"g-20261213-175605","at":"2026-12-13T17:56:05Z","by":"mll","kind":"docs","summary":"A [[tool]] edge's rev_key: decision, row done, log","advances":"backlog:edge-writes-tag-commit"}

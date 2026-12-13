@@ -868,3 +868,15 @@ Considered
 
 Rejected
 : new code
+
+---
+
+
+<a id="2026-12-13-edge-writes-tag-commit"></a>
+### A [[tool]] edge's rev_key moves the commit under the tag with the version (rhizoid v0.4.0)
+
+Entry date
+: 2026-12-13
+
+Done
+: git-rhizoid-builder landed edge-writes-tag-commit: rhizoid #93, released v0.4.0 (release PR #92). rev_key beside key; status and bump read both, bump now moves both in one commit (or the rev alone when only it is behind). Tests: bump.rs (behind listing, version-current rev-behind, one-commit move, rev-only, missing rev refused) and a core status case. Decision 2026-12-13-a-tool-edge-names-the-key-of-the-commit-under-its-tag. The land edge is docs' to add, with land taken out of its unpinned list.
