@@ -81,3 +81,4 @@
 {"id":"g-20261213-175605","at":"2026-12-13T17:56:05Z","by":"mll","kind":"docs","summary":"A [[tool]] edge's rev_key: decision, row done, log","advances":"backlog:edge-writes-tag-commit"}
 {"id":"g-20261213-175735","at":"2026-12-13T17:57:35Z","by":"mll","kind":"docs","summary":"Backlog assemble-test-stays-steady (20): a test that failed once"}
 {"id":"g-20261213-175905","at":"2026-12-13T17:59:05Z","by":"mll","kind":"docs","summary":"Backlog graph-names-its-rhizoid (1): older hosts refuse by name"}
+{"id":"g-20261214-123326","at":"2026-12-14T12:33:26Z","by":"tad update-pins","kind":"build","summary":"tad 0.19.1: the pin moved, the data re-canonicalized"}
