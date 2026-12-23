@@ -927,3 +927,19 @@ Opened
 
 Rank
 : 1
+
+
+<a id="tests-leave-no-temp"></a>
+### rhizoid's tests remove the temp folders they make
+
+Status
+: open
+
+Note
+: Seen 2026-12-23 by builder b-gr-abo (assemble-base-only): hundreds of fixture folders from rhizoid's test runs had piled up in $AGENT_BUILD/tmp, about 450 MB left in /home/mll/.cache/agent-build/77030b/tmp. Wanted: each test's fixture repositories and worktrees removed when the test ends, pass or fail (a guard dropped at scope end), so a run leaves nothing behind. Near assemble-test-stays-steady (the same git init temp folders). Proof: a full cargo test run leaves the temp folder as it found it.
+
+Opened
+: 2026-12-23
+
+Rank
+: 4
