@@ -863,3 +863,35 @@ Opened
 
 Rank
 : 1
+
+
+<a id="follows-idealkb-0451"></a>
+### rhizoid follow agrees with idealkb 0.45.1, so the conformance pin moves past 0.36.3
+
+Status
+: open
+
+Note
+: Raised 2026-12-23 by the Top: rhizoid-bump's pin idealkb-follow-conformance 0.36.3 -> 0.45.1 (git-rhizoid/rhizoid#101, replacing #100) fails land-check with make Error 101, a failing Rust test, two rounds running; rhizoid is the one follower that ends the round failed. New in idealkb since 0.36.3: marked generated pages, Takes-out in a pin's commit, and a base's own fields outside the markers. Wanted: read the failing test, decide which side is right; rhizoid's follow matches idealkb's follow.sh, or a gap in idealkb's conformance goes to b-ikb-o--builder--ideal-knowledge-base--owner; then land the pin (on #101 or superseding it) and release.
+
+Opened
+: 2026-12-23
+
+Rank
+: 0
+
+
+<a id="bump-round-holds-repeats"></a>
+### A follower whose bump fails the same way round after round becomes one open item, not a failed round
+
+Status
+: open
+
+Note
+: Asked 2026-12-23 by the Top, as ideal-knowledge-base did for its round: today one follower's failing bump PR (rhizoid's own idealkb pin, #100 then #101) makes every hourly rhizoid-bump round end failed, though all other pins landed. Wanted: when a pin's bump fails with the same reason in consecutive rounds, rhizoid bump records it once as an open item with its reason and PR (where: the follower's or the graph owner's base, to be decided), reports the round as done with that pin held, and stops reopening the PR until the source or follower changes; the item closes when the pin lands. Proof: a test with a follower whose check fails twice: the second round is not failed and names the held pin.
+
+Opened
+: 2026-12-23
+
+Rank
+: 2
