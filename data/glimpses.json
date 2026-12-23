@@ -82,3 +82,4 @@
 {"id":"g-20261213-175735","at":"2026-12-13T17:57:35Z","by":"mll","kind":"docs","summary":"Backlog assemble-test-stays-steady (20): a test that failed once"}
 {"id":"g-20261213-175905","at":"2026-12-13T17:59:05Z","by":"mll","kind":"docs","summary":"Backlog graph-names-its-rhizoid (1): older hosts refuse by name"}
 {"id":"g-20261214-123326","at":"2026-12-14T12:33:26Z","by":"tad update-pins","kind":"build","summary":"tad 0.19.1: the pin moved, the data re-canonicalized"}
+{"id":"g-20261223-115855","at":"2026-12-23T11:58:55Z","by":"mll","kind":"docs","summary":"Backlog edge-moves-schema-copies (0): declared #:schema copies move"}
