@@ -847,3 +847,19 @@ Opened
 
 Rank
 : 0
+
+
+<a id="edge-moves-checksums"></a>
+### A [[tool]] edge also moves the checksums of the release it moves to, so a sha-pinned tool can ride the timer
+
+Status
+: open
+
+Note
+: Seen 2026-12-23 by the builder of edge-moves-schema-copies (v0.5.0): surya's osfact edge (device.toml procedures.surya-pack-root) also pins osfact_sha256 and distribution_sha256, which rhizoid does not move, so docs' graph holds that edge back from the rhizoid-bump timer and it moves by hand. Wanted: an edge names the keys of checksums and where each comes from in the new release (a release asset's published sha256, or a sum rhizoid computes over the fetched asset), writes them in the same bump commit as the version, and status calls the pin behind if a checksum does not match the pinned release. Look first at how surya-lab and lab-tools publish these sums. Proof: a test where a version and two sha256 keys at an older release list behind and bump now moves all three in one commit; then the orchestrator gives the osfact edge moved_by = rhizoid-bump.
+
+Opened
+: 2026-12-23
+
+Rank
+: 1
