@@ -892,3 +892,15 @@ Entry date
 
 Done
 : git-rhizoid-builder landed edge-moves-schema-copies: rhizoid #97 (local route), released v0.5.0 (release PR #98). Tests in bump.rs: behind listing, one-commit move, copies-only branch, stray and second mentions refused, missing line refused, records passed over, with rev_key. A review found two defects before landing (an older copy tag left behind elsewhere; records rewritten), both fixed test first. Tried read-only on surya-lab at osfact 0.57.0: its four parts have no #:schema line now (surya #544), so the edge lists behind until surya restores them. Left: hosts move to v0.5.0, surya restores the lines, docs adds the edge; osfact_sha256 and distribution_sha256 beside the version are not moved by it. Decision 2026-12-23-a-tool-edge-declares-the-other-lines-that-name-its-release.
+
+---
+
+
+<a id="2026-12-23-follows-idealkb-0451"></a>
+### rhizoid follow agrees with idealkb 0.45.1 (rhizoid v0.5.1)
+
+Entry date
+: 2026-12-23
+
+Done
+: git-rhizoid-builder landed follows-idealkb-0451: rhizoid #101 (local route), released v0.5.1 (release PR #102). The failing test was idealkb's test-follow.sh with rhizoid standing in; idealkb was right: follow did not lay bin/install-ikb.sh and bin/install-tad.sh at the repository root nor delete what a '#! remove = FILE' line names. Both added test first; bump refuses a listed or removed path outside the follower. Left: bump's slice commit writes no Takes-out line as update-pins does, so land may refuse it; send_back.rs tests once collided on a temporary folder in CI (passed on re-run).

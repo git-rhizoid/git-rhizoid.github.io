@@ -86,3 +86,4 @@
 {"id":"g-20261223-121606","at":"2026-12-23T12:16:06Z","by":"git-rhizoid-builder.77030b","kind":"docs","summary":"edge-moves-schema-copies done: rhizoid v0.5.0, a tool edge's copies move with its pin","advances":"backlog:edge-moves-schema-copies"}
 {"id":"g-20261223-121802","at":"2026-12-23T12:18:02Z","by":"mll","kind":"docs","summary":"Backlog edge-moves-checksums (1): sha-pinned tools ride the timer"}
 {"id":"g-20261223-163540","at":"2026-12-23T16:35:40Z","by":"mll","kind":"docs","summary":"Backlog follows-idealkb-0451 (0), bump-round-holds-repeats (2)"}
+{"id":"g-20261223-165127","at":"2026-12-23T16:51:27Z","by":"git-rhizoid-builder","kind":"docs","summary":"Backlog follows-idealkb-0451 done: rhizoid v0.5.1","advances":"backlog:follows-idealkb-0451"}
