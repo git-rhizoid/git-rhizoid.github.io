@@ -84,3 +84,4 @@
 {"id":"g-20261214-123326","at":"2026-12-14T12:33:26Z","by":"tad update-pins","kind":"build","summary":"tad 0.19.1: the pin moved, the data re-canonicalized"}
 {"id":"g-20261223-115855","at":"2026-12-23T11:58:55Z","by":"mll","kind":"docs","summary":"Backlog edge-moves-schema-copies (0): declared #:schema copies move"}
 {"id":"g-20261223-121606","at":"2026-12-23T12:16:06Z","by":"git-rhizoid-builder.77030b","kind":"docs","summary":"edge-moves-schema-copies done: rhizoid v0.5.0, a tool edge's copies move with its pin","advances":"backlog:edge-moves-schema-copies"}
+{"id":"g-20261223-121802","at":"2026-12-23T12:18:02Z","by":"mll","kind":"docs","summary":"Backlog edge-moves-checksums (1): sha-pinned tools ride the timer"}
