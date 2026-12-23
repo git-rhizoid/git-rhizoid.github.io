@@ -837,7 +837,7 @@ Rank
 ### A [[tool]] edge declares its tag's #:schema copies in a follower, and a bump moves them all together
 
 Status
-: open
+: done
 
 Note
 : Asked 2026-12-23 by o-lpoco-o--orchestrator--linux-phone-oco--owner on the Top's word. The schema practice puts the producer's tag in every data file's #:schema line (surya-lab's parts/*.toml name osfact's tag), but rhizoid's pin-copies refuse a bump when the tag is also written elsewhere, and one edge per file fails too since each counts the others as copies. Proposed shape: copies = [{ file = "parts/*.toml", line = '#:schema .../osfact-v{version}/...' }] on the edge, each copy held to its line template; status reads every copy and calls the pin behind if any differs; bump now writes the pin and all copies in one commit; a mention outside the declared copies still refuses. Surya drops its parts' #:schema lines meanwhile, with a note naming this item. Failing test first in tests/bump.rs (a follower with a pin plus two parts copies at an older tag lists behind, bump now moves all three; a stray undeclared copy still refuses). Release, then tell the orchestrator so surya restores its lines and docs' edge gains copies.

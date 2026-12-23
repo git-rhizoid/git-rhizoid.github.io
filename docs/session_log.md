@@ -880,3 +880,15 @@ Entry date
 
 Done
 : git-rhizoid-builder landed edge-writes-tag-commit: rhizoid #93, released v0.4.0 (release PR #92). rev_key beside key; status and bump read both, bump now moves both in one commit (or the rev alone when only it is behind). Tests: bump.rs (behind listing, version-current rev-behind, one-commit move, rev-only, missing rev refused) and a core status case. Decision 2026-12-13-a-tool-edge-names-the-key-of-the-commit-under-its-tag. The land edge is docs' to add, with land taken out of its unpinned list.
+
+---
+
+
+<a id="2026-12-23-edge-moves-schema-copies"></a>
+### A [[tool]] edge's copies move with its pin (rhizoid v0.5.0)
+
+Entry date
+: 2026-12-23
+
+Done
+: git-rhizoid-builder landed edge-moves-schema-copies: rhizoid #97 (local route), released v0.5.0 (release PR #98). Tests in bump.rs: behind listing, one-commit move, copies-only branch, stray and second mentions refused, missing line refused, records passed over, with rev_key. A review found two defects before landing (an older copy tag left behind elsewhere; records rewritten), both fixed test first. Tried read-only on surya-lab at osfact 0.57.0: its four parts have no #:schema line now (surya #544), so the edge lists behind until surya restores them. Left: hosts move to v0.5.0, surya restores the lines, docs adds the edge; osfact_sha256 and distribution_sha256 beside the version are not moved by it. Decision 2026-12-23-a-tool-edge-declares-the-other-lines-that-name-its-release.

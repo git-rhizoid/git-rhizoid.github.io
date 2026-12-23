@@ -295,3 +295,22 @@ Why
 
 Rejected
 : A {commit} placeholder in value or line: a line or value is one place, and lab.toml holds rev and version as two keys, so one template cannot reach both; it would also need a second edit path. A gate script that writes rev: bends around the gap, leaves the pin half-read by status. Comparing the tag object: an annotated tag's object is not the commit pinned.
+
+
+<a id="2026-12-23-a-tool-edge-declares-the-other-lines-that-name-its-release"></a>
+### 2026-12-23-a-tool-edge-declares-the-other-lines-that-name-its-release
+
+Date
+: 2026-12-23
+
+Brief
+: A [[tool]] edge may declare copies = [{ file = GLOB, line = TEMPLATE with {version} }]: the other lines of a follower that name its release, read by status and moved with the pin by bump in one commit.
+
+Decision
+: [[tool]] gains copies. file is a git glob that git itself reads at the graph revision (diff-tree from the empty tree with :(top,glob)); line is the whole line with one {version}, naming one word. Each file the glob matches holds a line of that shape and every such line is moved; it is never the pin file or one of also; a file marked rhizoid-records is passed over. status calls the pin behind when any line differs from the newest release; bump now writes the pin and the copies in one commit (NAME-VERSION-copies when only copies were behind) and, with the commit current, leaves rev_key alone. A matched file without the line, or a glob matching no file, is behind and refused by name. pin-copies excludes exactly the declared lines, and now looks for the pinned tag and every older tag a declared line still names. Released as rhizoid v0.5.0 (rhizoid #97). Hosts move to it before a graph uses copies, since graph types deny unknown fields.
+
+Why
+: The canon's one fact one owner: where a copy must exist it names its mover (dry). The schema practice puts the producer's tag on every data file's #:schema line, so those copies must exist; declaring them by glob and line keeps the refusal for every other mention. Case: surya-lab parts and osfact (backlog edge-moves-schema-copies).
+
+Rejected
+: One [[tool]] edge per file: each counts the others as copies, and a new part needs a new edge. Excluding whole declared files from pin-copies: a second mention in them would be left stale unseen. Moving any mention of the tag found anywhere: history and prose would be rewritten. A {version} template without a glob, one entry per file: the graph would follow every file a follower adds. A glob matcher of our own or a new crate: git already reads globs.
