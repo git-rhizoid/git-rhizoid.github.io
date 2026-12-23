@@ -802,13 +802,13 @@ Rank
 
 
 <a id="assemble-test-stays-steady"></a>
-### assemble's reference-tag refusal test passes every run, not only on a rerun
+### rhizoid's tests that git init in a temp folder pass every run, not only on a rerun
 
 Status
 : open
 
 Note
-: Seen 2026-12-13 by the builder of edge-writes-tag-commit (v0.4.0): crates/rhizoid-cli/tests/assemble.rs a_list_whose_base_or_entry_is_a_reference_tag_of_the_graph_is_refused failed once during make land-check on a parallel git init template copy, then passed on rerun; unrelated to that change. Wanted: find what the parallel runs share (a git template dir, HOME, a fixed temp path) and give each test its own, so land-check never needs a rerun. Proof: the test passes 50 runs in a row under cargo test's default parallelism.
+: Seen twice: 2026-12-13 assemble.rs a_list_whose_base_or_entry_is_a_reference_tag_of_the_graph_is_refused failed once on a parallel git init template copy; 2026-12-23 send_back.rs failed in CI on release PR #102 when git init found a file already in its temporary folder; both passed on rerun. Wanted: find what parallel tests share (a temp path, git's template dir, HOME) and give each its own, so land-check and CI never need a rerun. Proof: assemble and send_back pass 50 runs in a row under cargo test's default parallelism.
 
 Opened
 : 2026-12-13
@@ -895,3 +895,19 @@ Opened
 
 Rank
 : 2
+
+
+<a id="bump-commit-takes-out"></a>
+### bump's slice commit names what it removes in Takes-out lines, as idealkb's update-pins.sh does
+
+Status
+: open
+
+Note
+: Seen 2026-12-23 by the builder of follows-idealkb-0451 (v0.5.1): rhizoid bump's slice commit writes no Takes-out: lines, so land's stale-tree guard may refuse a bump that removes followed lines or files (#! remove = FILE, a generic file dropped). Wanted: bump adds a Takes-out: PATH line per file it removes or empties of lines main added recently, matching update-pins.sh. Proof: a test where a slice bump removes a followed file and the commit message names it.
+
+Opened
+: 2026-12-23
+
+Rank
+: 1
