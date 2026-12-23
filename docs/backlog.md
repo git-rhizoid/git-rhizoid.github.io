@@ -917,13 +917,13 @@ Rank
 ### rhizoid assemble accepts a list with no entries: the tag is made on the base commit, and --reproduces works as for any list
 
 Status
-: open
+: done
 
 Note
-: From linux-phone-oco orchestration, 2026-12-23, under docs decision 2026-12-23-one-lab-layout-and-the-flow-to-the-default: a phone's first proven kernel is its base alone. surya's proven/1 is exactly that, to be tagged int/surya/proven/fd78d17954a8/1. Today (v0.5.1) assemble refuses it: crates/rhizoid-core/src/assemble.rs:180, list NAME has no entries. Wanted: entries = [] accepted; the annotated tag made on the base commit, its tree the base's, its recipe naming the base and no entries; --reproduces comparing as for any list; an unchanged empty list makes no new tag, as for others. Blocks nothing now: surya builds from the base commit and names it in full, and the tag follows once rhizoid can make it. Any phone whose first proven kernel is its base meets this. Proof, failing first: a fixture list with entries = [] assembles to int/DEVICE/LIST/BASE/1 whose tree equals the base's; --reproduces the base commit says equal; a second run makes no tag.
+: From linux-phone-oco orchestration, 2026-12-23, under docs decision 2026-12-23-one-lab-layout-and-the-flow-to-the-default: a phone's first proven kernel is its base alone; surya's proven/1 is exactly that, to be tagged int/surya/proven/fd78d17954a8/1, and its piece 96-composed-base waits on the tag. Until v0.5.1 assemble refused it (list NAME has no entries). Done 2026-12-23: rhizoid v0.5.2 (git-rhizoid/rhizoid PR #104, release PR #105, tag commit a24152c, x86_64 binary and sha256 attached). entries = [] assembles to the int/ tag on the base commit, its tree the base's; --reproduces compares as for any list; an unchanged empty list makes no new tag. The entries key must be written, even empty. Proof: crates/rhizoid-cli/tests/assemble.rs, the bare list fixture.
 
 Opened
 : 2026-12-23
 
 Rank
-: 3
+: 1
