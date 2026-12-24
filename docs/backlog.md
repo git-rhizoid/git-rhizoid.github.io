@@ -949,10 +949,10 @@ Rank
 ### assemble merges a known-good entry's tested commit, not its branch tip, and refuses when that commit is not on the branch
 
 Status
-: open
+: done
 
 Note
-: From linux-phone-oco orchestration, 2026-12-24, found by walleye's proven/6 builder (google-walleye-lab #2216): a proven kernel tag must hold exactly what was tested. Today (v0.5.2) a known-good entry already needs test_run and tested_commit, resolved to a full sha (crates/rhizoid-core/src/assemble.rs), and the recipe records it, but the merge takes the branch tip: a topic that moved after its run goes in untested. Wanted: a known-good entry merges its tested_commit; assemble refuses when that commit is not on the branch (not an ancestor of its tip), naming both; trying entries still merge the tip; the report says which commit each entry merged. Touches every phone's proven list. Questions to walleye's coordinator. Proof, failing first: a fixture topic tested at C1 then moved to C2 assembles to a tag holding C1 and not C2; a tested_commit off the branch is refused.
+: From linux-phone-oco orchestration, 2026-12-24, found by walleye's proven/6 builder (google-walleye-lab #2216): a proven kernel tag must hold exactly what was tested; until v0.5.3 assemble merged a known-good entry's branch tip. Done 2026-12-24: rhizoid v0.5.4 (git-rhizoid/rhizoid PR #109, release PR #110, tag commit f15b239, x86_64 binary and sha256 attached and checked). A known-good entry merges its tested_commit; the branch must hold it (tip or ancestor, local over origin's), else nothing is made and the refusal names entry, commit and tip. Trying entries merge the tip. entry.N.sha names the merged commit. A tip moving past the tested commit makes no new tag. status reads a known-good entry against its tested commit: an older tag holding an untested tip is behind; not-known-yet when the clone lacks the commit or is shallow. All ten known-good entries of walleye's proven list had their tested commit at the tip, so none moved. Left: row assemble-stacked-entry-untested; no test yet for the not-known-yet cases.
 
 Opened
 : 2026-12-24
@@ -985,6 +985,22 @@ Status
 
 Note
 : Seen 2026-12-24 by the builder of bump-commit-takes-out (v0.5.3), which matched idealkb's pin-takes-out.sh: that script put the base folder in front of bin/install-ikb.sh and bin/install-tad.sh, though follow.sh lays them at the repository root, so a base in a subfolder got no Takes-out line for them. idealkb fixed it in v0.46.1 (told by ideal-knowledge-base's owner; bin/test-pin-takes-out.sh covers a root base and a base in kb/). Wanted: rhizoid bump follows the same rule. Proof: a slice bump with the base in kb/ that changes an install script names it at the root.
+
+Opened
+: 2026-12-24
+
+Rank
+: 3
+
+
+<a id="assemble-stacked-entry-untested"></a>
+### An entry stacked on a later commit of a known-good branch cannot bring that branch's untested commits into a proven tag unseen
+
+Status
+: open
+
+Note
+: Left by assemble-merges-tested (v0.5.4): when a later entry's branch is built on a commit of a known-good branch past its tested_commit, merging the later entry brings those untested commits in. Also a tested_commit the base already holds merges nothing and reports already-in (stated in the README). Wanted: assemble names such commits (commits of a known-good branch past tested_commit that arrive through another entry) and refuses or reports them; and tests for status's not-known-yet cases (missing commit, shallow clone). Proof: a fixture with topic B stacked on topic A's untested C2 is refused naming C2.
 
 Opened
 : 2026-12-24

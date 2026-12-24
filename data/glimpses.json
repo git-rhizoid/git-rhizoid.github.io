@@ -95,3 +95,4 @@
 {"id":"g-20261224-031118","at":"2026-12-24T03:11:18Z","by":"mll","kind":"docs","summary":"bump-commit-takes-out done: rhizoid v0.5.3 writes Takes-out lines"}
 {"id":"g-20261224-031247","at":"2026-12-24T03:12:47Z","by":"mll","kind":"docs","summary":"Filed follows-idealkb-0454: follow refuses absolute and .. names"}
 {"id":"g-20261224-032106","at":"2026-12-24T03:21:06Z","by":"mll","kind":"docs","summary":"Filed bump-takes-out-root-installs: install scripts named at the root"}
+{"id":"g-20261224-032351","at":"2026-12-24T03:23:51Z","by":"mll","kind":"docs","summary":"assemble-merges-tested done in rhizoid v0.5.4; stacked-entry gap filed"}
