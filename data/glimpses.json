@@ -109,3 +109,4 @@
 {"id":"g-20261224-125134","at":"2026-12-24T12:51:34Z","by":"b-gr-sfs","kind":"docs","summary":"follow's slice format specified in rhizoid's docs/slice.md; follow_agrees retired","advances":"backlog:slice-format-spec"}
 {"id":"g-20261224-125548","at":"2026-12-24T12:55:48Z","by":"mll","kind":"docs","summary":"Filed follow-says-its-own-name: follow's words stop naming idealkb scripts"}
 {"id":"g-20261224-133127","at":"2026-12-24T13:31:27Z","by":"b-gr-asil","kind":"docs","summary":"assemble-shares-its-list done: rhizoid v0.8.0 assemble --push and local-only","advances":"backlog:assemble-shares-its-list"}
+{"id":"g-20261224-133704","at":"2026-12-24T13:37:04Z","by":"mll","kind":"docs","summary":"Filed local-only-every-tag: older int/ tags and symlinked clones"}

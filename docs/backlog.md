@@ -1084,3 +1084,19 @@ Opened
 
 Rank
 : 5
+
+
+<a id="local-only-every-tag"></a>
+### status reports local-only for every int/ tag a clone holds, and a clone reached through a symlink matches its graph edge
+
+Status
+: open
+
+Note
+: Left by assemble-shares-its-list (v0.8.0, git-rhizoid/rhizoid #127): status checks only the newest tag of each list, so an older int/ tag only the clone holds is not reported; a clone reached through a symlink matches no graph edge, so assemble --push falls back to release tags starting with v. Wanted: every int/ tag of the scheme checked against origin; the clone path resolved before matching edges. Proof: a fixture with an older local-only int/ tag reported; a symlinked clone path finds its edge's release_prefix.
+
+Opened
+: 2026-12-24
+
+Rank
+: 4
