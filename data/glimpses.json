@@ -91,3 +91,4 @@
 {"id":"g-20261223-211101","at":"2026-12-23T21:11:01Z","by":"mll","kind":"docs","summary":"Filed assemble-base-only: an empty assemble list tags the base itself (surya proven/1)"}
 {"id":"g-20261223-212521","at":"2026-12-23T21:25:21Z","by":"mll","kind":"docs","summary":"assemble-base-only done: rhizoid v0.5.2 tags a base-only list"}
 {"id":"g-20261223-212628","at":"2026-12-23T21:26:28Z","by":"mll","kind":"docs","summary":"Filed tests-leave-no-temp: rhizoid tests leave fixture folders behind"}
+{"id":"g-20261224-030536","at":"2026-12-24T03:05:36Z","by":"mll","kind":"docs","summary":"Filed assemble-merges-tested: known-good entries merge their tested commit"}

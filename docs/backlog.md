@@ -943,3 +943,19 @@ Opened
 
 Rank
 : 4
+
+
+<a id="assemble-merges-tested"></a>
+### assemble merges a known-good entry's tested commit, not its branch tip, and refuses when that commit is not on the branch
+
+Status
+: open
+
+Note
+: From linux-phone-oco orchestration, 2026-12-24, found by walleye's proven/6 builder (google-walleye-lab #2216): a proven kernel tag must hold exactly what was tested. Today (v0.5.2) a known-good entry already needs test_run and tested_commit, resolved to a full sha (crates/rhizoid-core/src/assemble.rs), and the recipe records it, but the merge takes the branch tip: a topic that moved after its run goes in untested. Wanted: a known-good entry merges its tested_commit; assemble refuses when that commit is not on the branch (not an ancestor of its tip), naming both; trying entries still merge the tip; the report says which commit each entry merged. Touches every phone's proven list. Questions to walleye's coordinator. Proof, failing first: a fixture topic tested at C1 then moved to C2 assembles to a tag holding C1 and not C2; a tested_commit off the branch is refused.
+
+Opened
+: 2026-12-24
+
+Rank
+: 1
