@@ -110,3 +110,4 @@
 {"id":"g-20261224-125548","at":"2026-12-24T12:55:48Z","by":"mll","kind":"docs","summary":"Filed follow-says-its-own-name: follow's words stop naming idealkb scripts"}
 {"id":"g-20261224-133127","at":"2026-12-24T13:31:27Z","by":"b-gr-asil","kind":"docs","summary":"assemble-shares-its-list done: rhizoid v0.8.0 assemble --push and local-only","advances":"backlog:assemble-shares-its-list"}
 {"id":"g-20261224-133704","at":"2026-12-24T13:37:04Z","by":"mll","kind":"docs","summary":"Filed local-only-every-tag: older int/ tags and symlinked clones"}
+{"id":"g-20261224-133818","at":"2026-12-24T13:38:18Z","by":"mll","kind":"docs","summary":"Filed tag-held-as-candidate: a deliberately local int/ tag is data"}
