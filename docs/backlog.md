@@ -901,10 +901,10 @@ Rank
 ### bump's slice commit names what it removes in Takes-out lines, as idealkb's update-pins.sh does
 
 Status
-: open
+: done
 
 Note
-: Seen 2026-12-23 by the builder of follows-idealkb-0451 (v0.5.1): rhizoid bump's slice commit writes no Takes-out: lines, so land's stale-tree guard may refuse a bump that removes followed lines or files (#! remove = FILE, a generic file dropped). Wanted: bump adds a Takes-out: PATH line per file it removes or empties of lines main added recently, matching update-pins.sh. Proof: a test where a slice bump removes a followed file and the commit message names it.
+: Seen 2026-12-23 by the builder of follows-idealkb-0451 (v0.5.1): rhizoid bump's slice commit wrote no Takes-out: lines, so land's stale-tree guard could refuse a bump that removes followed lines or files (#! remove = FILE, a generic file dropped). Done 2026-12-24: rhizoid v0.5.3 (git-rhizoid/rhizoid PR #106, release PR #108, tag commit 0752bd4, x86_64 binary and sha256 attached). A slice bump's commit names what it takes out on Takes-out: PATH lines, matching idealkb's update-pins.sh. Proof: a test where a slice bump removes a followed file and the commit message names it.
 
 Opened
 : 2026-12-23
