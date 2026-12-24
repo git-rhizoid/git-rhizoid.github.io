@@ -104,3 +104,4 @@
 {"id":"g-20261224-082214","at":"2026-12-24T08:22:14Z","by":"mll","kind":"docs","summary":"follow-side-escapes done: rhizoid v0.6.2 writes nothing outside the repository"}
 {"id":"g-20261224-082831","at":"2026-12-24T08:28:31Z","by":"mll","kind":"docs","summary":"Decided: rhizoid follow is the one follow; idealkb's follow.sh goes"}
 {"id":"g-20261224-083028","at":"2026-12-24T08:30:28Z","by":"mll","kind":"docs","summary":"Filed assemble-shares-its-list: assemble --push and local-only in status"}
+{"id":"g-20261224-083928","at":"2026-12-24T08:39:28Z","by":"mll","kind":"docs","summary":"slice-format-spec widened: follow_agrees retires, follow.sh is gone"}

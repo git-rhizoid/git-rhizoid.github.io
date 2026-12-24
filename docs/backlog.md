@@ -1042,19 +1042,19 @@ Rank
 
 
 <a id="slice-format-spec"></a>
-### rhizoid specifies the slice format it follows, in one document beside its tests
+### rhizoid specifies the slice format it follows, in one document beside its own tests, and follow_agrees retires
 
 Status
 : open
 
 Note
-: Decision 2026-12-24-rhizoid-is-the-one-follow: once idealkb's bin/follow.sh goes, rhizoid holds the specification of a slice: generic and its #! lines (remove, pin, marker, from), own, the marked part of AGENTS.md and tables.toml, a base in a folder, install scripts at the root, the refusals, exit codes 0/3/2/1 and the said lines a caller parses (the base changed its generic part, had its own version). Wanted: docs/slice.md (or the README's section) naming each rule with the test that proves it; follow_agrees kept while follow.sh exists. Proof: each rule in the document names a test that exists.
+: Decision 2026-12-24-rhizoid-is-the-one-follow. idealkb v0.47.0 (told by its owner 2026-12-24): bin/follow.sh is now a ten-line entry running the pinned rhizoid follow (bin/install-rhizoid.sh pins v0.6.2 and its sha256, installs to ~/.cache/idealkb/rhizoid-v0.6.2/); follow.sh as a shell implementation is gone, so follow_agrees would compare rhizoid with itself. Wanted: (1) follow_agrees's scenarios kept as rhizoid's own tests with the expected stdout, stderr, exit and tree written in them (taken from follow.sh 0.46.6 where they agreed, rhizoid's where rhizoid is stricter); the Makefile no longer clones idealkb for follow and the IDEALKB_VERSION edge is retired in docs' graph by its owner (say so to the lane); (2) docs/slice.md naming each rule - generic and its #! lines (remove, pin, marker, from), own, the marked part of AGENTS.md and tables.toml, a base in a folder, install scripts at the root, the refusals, exit codes 0/3/2/1/128, the said lines a caller parses (the base changed its generic part, had its own version) - each with the test that proves it. Proof: every rule names a test that exists; make land-check passes with no idealkb clone.
 
 Opened
 : 2026-12-24
 
 Rank
-: 2
+: 1
 
 
 <a id="assemble-shares-its-list"></a>
