@@ -1025,17 +1025,17 @@ Rank
 : 1
 
 
-<a id="follow-follower-side-escapes"></a>
-### rhizoid follow does not write outside the repository or into .git through what the follower holds or a listed name
+<a id="follow-side-escapes"></a>
+### rhizoid follow does not write outside the repository or into .git through what the follower holds or a listed name, as idealkb 0.46.6 refuses
 
 Status
 : open
 
 Note
-: Found 2026-12-24 by the programmer reviewing follow-remove-escape, in rhizoid v0.6.1 and idealkb 0.46.3 alike unless said: a symlink the follower holds is followed (repo/link -> ../ext: a listed link/q.sql is written outside, #! remove = link/victim deletes outside); through a dangling symlink rhizoid writes where the shell cp refuses (rhizoid only); a listed .git/config (with #! from) writes the follower config. Other differences, none deletes outside: the shell globs removal words and rhizoid does not; [[:space:]] under bash in a UTF-8 locale is wider than ASCII; a NUL in generic. Wanted: the shared ones told to idealkb and agreed, the rhizoid-only one refused as cp does.
+: Found 2026-12-24 by the programmer reviewing follow-remove-escape, in rhizoid v0.6.1 and idealkb 0.46.3 alike unless said: a symlink the follower holds is followed (repo/link -> ../ext: a listed link/q.sql is written outside, #! remove = link/victim deletes outside); through a dangling symlink rhizoid writes where the shell cp refuses (rhizoid only); a listed .git/config (with #! from) writes the follower config. Other differences, none deletes outside: the shell globbed removal words (idealkb 0.46.5 set -f), [[:space:]] under bash in a UTF-8 locale is wider than ASCII, a NUL in generic. Re-filed from follow-follower-side-escapes for its name. idealkb fixed the shared ones in v0.46.6 (told by its owner): before laying anything, exit 2 - the #! pin name and #! from never absolute or ..; a listed or removed path with a .git component; a symlink at the pin or any listed or removed file, or in a folder above it, that resolves outside the repository. bin/test-follow.sh covers pin=../p.toml, pin=/tmp/p.toml, list=.git/config, a symlinked file and a symlinked folder. Wanted: rhizoid follow agrees with 0.46.6 byte for byte and the pin moves to it; the dangling-symlink case refused as cp does. Proof: follow_agrees on 0.46.6 with those cases; nothing written outside.
 
 Opened
 : 2026-12-24
 
 Rank
-: 2
+: 1
