@@ -333,3 +333,22 @@ Why
 
 Rejected
 : Keeping both with follow_agrees forever (every hole twice); rhizoid's spec held in idealkb (the one implementation would conform to a document it does not own); rhizoid defaulting --source to its own clone (rhizoid has no clone of the source; the caller names it); installing into ~/.local/bin (shared, unpinned).
+
+
+<a id="2026-12-24-a-tool-edge-moves-its-sha256"></a>
+### 2026-12-24-a-tool-edge-moves-its-sha256
+
+Date
+: 2026-12-24
+
+Brief
+: A [[tool]] edge names its pinned sums as sha256 = [{key|line, asset|path}]; bump moves them with the version, from GitHub's asset digest or the file at the tag, and never writes over a wrong one at the newest version.
+
+Decision
+: Built in rhizoid v0.7.0 (PR #123). Each entry says where the pin file holds the sum (key, or a whole line with one {sha256}) and what it is of: a release asset (the digest GitHub computed of the stored bytes, asked with gh api) or a file of the source at the tag, hashed from the clone. bump moves version and sums in one commit; the bump PR checks and review are the gate. status (pin-sha256) calls a sum that is not the pinned release's, unnamed or on two lines moved-by-hand, and one not checked or not yet given by the newest release behind. bump refuses, as a standing reason, a release that gives no sum and a wrong sum at the newest version; a gh or path error is that pin's alone.
+
+Why
+: surya pins five sums beside osfact and idealkb a rhizoid binary's; without them a sha-pinned tool cannot ride the timer. The digest is the hash of the bytes a consumer downloads, needs no download, and does not rest on a sum file the uploader wrote. A file replaced under a tag must never be laundered into a pin.
+
+Rejected
+: Reading the release's ASSET.sha256 (written by the same uploader as the asset, and not every project publishes one); downloading and hashing each asset on every status run (the same trust as the digest, at megabytes per edge per run); asset sums only (surya pins four files of the source too); overwriting a wrong sum at the current version (launders a replaced asset); a gh failure stopping the whole run (one edge's outage would stop every pin).

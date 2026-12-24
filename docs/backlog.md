@@ -853,10 +853,10 @@ Rank
 ### A [[tool]] edge also moves the checksums of the release it moves to, so a sha-pinned tool can ride the timer
 
 Status
-: open
+: done
 
 Note
-: Seen 2026-12-23 by the builder of edge-moves-schema-copies (v0.5.0): surya's osfact edge (device.toml procedures.surya-pack-root) also pins osfact_sha256 and distribution_sha256, which rhizoid does not move, so docs' graph holds that edge back from the rhizoid-bump timer and it moves by hand. Wanted: an edge names the keys of checksums and where each comes from in the new release (a release asset's published sha256, or a sum rhizoid computes over the fetched asset), writes them in the same bump commit as the version, and status calls the pin behind if a checksum does not match the pinned release. Look first at how surya-lab and lab-tools publish these sums. Proof: a test where a version and two sha256 keys at an older release list behind and bump now moves all three in one commit; then the orchestrator gives the osfact edge moved_by = rhizoid-bump.
+: Done 2026-12-24: rhizoid v0.7.0 (PR #123; release PR #124, tag commit a3bbcf5). A [[tool]] edge takes sha256 = [{key|line, asset|path}] and bump moves the sums with the version in one commit (decision 2026-12-24-a-tool-edge-moves-its-sha256; tests in crates/rhizoid-cli/tests/sha256.rs). Against surya-lab origin/main all five sums of procedures.surya-pack-root match osfact-v0.61.0. Left: orchestration adds the osfact edge to docs' graph once every host runs v0.7.0 (unknown fields are refused), and surya-lab marks data/** and docs/** rhizoid-records first, or bump refuses the edge for osfact-v0.61.0 written in data/backlog.json and docs/backlog.md.
 
 Opened
 : 2026-12-23

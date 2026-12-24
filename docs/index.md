@@ -4,6 +4,6 @@
 
 - [Backlog](backlog.md): 69
 - [Concepts](concepts.md): 16
-- [Decisions](decisions.md): 15
+- [Decisions](decisions.md): 16
 - [Session Log](session_log.md): 57
 - [Sources](sources.md): 30
