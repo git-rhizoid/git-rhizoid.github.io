@@ -1055,3 +1055,19 @@ Opened
 
 Rank
 : 2
+
+
+<a id="assemble-shares-its-list"></a>
+### assemble --push shares the tag and every branch its list names, and status names a list entry or int tag that only the local clone holds
+
+Status
+: open
+
+Note
+: Asked 2026-12-24 by walleye's coordinator: walleye's proven/6 (google-walleye-lab #2232) is assembled from a list on main naming archive/walleye-panel-s6e3fa5-635fe258b, and that branch and the tag int/walleye/proven/v7.3/5 exist only in the lab machine's clone, not in the fork grenudi/linux, so nobody else can assemble the list. rhizoid (v0.6.2) has --push for bump only; assemble makes tags locally and status does not report a list entry or int tag missing from origin. Wanted: assemble --push pushes the new tag and each entry's branch (and the base, if a fork commit) to the clone's origin, create-only (never moving a branch or tag origin holds differently: that is a finding naming both shas); status reports local-only for a listed branch or an int/ tag that origin lacks, with the push command. Until then the repository's owner pushes them with plain git. Proof: a fixture with a bare origin: assemble --push leaves origin holding the tag and the entries; status before says local-only, after says current; a branch origin holds at another sha is refused.
+
+Opened
+: 2026-12-24
+
+Rank
+: 2
