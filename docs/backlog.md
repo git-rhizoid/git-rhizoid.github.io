@@ -975,3 +975,19 @@ Opened
 
 Rank
 : 1
+
+
+<a id="bump-takes-out-root-installs"></a>
+### bump names bin/install-ikb.sh and bin/install-tad.sh at the repository root on Takes-out lines, as idealkb 0.46.1 does
+
+Status
+: open
+
+Note
+: Seen 2026-12-24 by the builder of bump-commit-takes-out (v0.5.3), which matched idealkb's pin-takes-out.sh: that script put the base folder in front of bin/install-ikb.sh and bin/install-tad.sh, though follow.sh lays them at the repository root, so a base in a subfolder got no Takes-out line for them. idealkb fixed it in v0.46.1 (told by ideal-knowledge-base's owner; bin/test-pin-takes-out.sh covers a root base and a base in kb/). Wanted: rhizoid bump follows the same rule. Proof: a slice bump with the base in kb/ that changes an install script names it at the root.
+
+Opened
+: 2026-12-24
+
+Rank
+: 3
