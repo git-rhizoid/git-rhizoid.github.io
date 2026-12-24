@@ -314,3 +314,22 @@ Why
 
 Rejected
 : One [[tool]] edge per file: each counts the others as copies, and a new part needs a new edge. Excluding whole declared files from pin-copies: a second mention in them would be left stale unseen. Moving any mention of the tag found anywhere: history and prose would be rewritten. A {version} template without a glob, one entry per file: the graph would follow every file a follower adds. A glob matcher of our own or a new crate: git already reads globs.
+
+
+<a id="2026-12-24-rhizoid-is-the-one-follow"></a>
+### 2026-12-24-rhizoid-is-the-one-follow
+
+Date
+: 2026-12-24
+
+Brief
+: rhizoid follow is the one implementation of following an idealkb-style slice; idealkb's bin/follow.sh goes, update-pins.sh calls a pinned rhizoid, and the slice format is specified in rhizoid.
+
+Decision
+: Asked by ideal-knowledge-base's owner, 2026-12-24, after three rounds of escapes closed in both tools. (1) rhizoid v0.6.2 does what update-pins.sh needs of follow.sh: same stdout, exit codes 0/3/2/1 and files; the two lines it parses are printed character for character; idealkb v0.46.6's test-follow.sh passes with rhizoid standing in. rhizoid stays stricter where it refuses an escape follow.sh lets through. (2) idealkb pins a rhizoid release and the sha256 of its x86_64 Linux binary in its own files, downloads the release asset, refuses it unless its sha256 is the pinned one (the asset's .sha256 alone is not trust, it comes from the same place), and installs it to a path of its own, e.g. ${XDG_CACHE_HOME:-$HOME/.cache}/idealkb/rhizoid-vX/rhizoid; the pin and its sha move together through rhizoid bump once edge-moves-checksums is done. Elsewhere, cargo install --locked --git https://github.com/git-rhizoid/rhizoid --tag vX --root PATH. (3) rhizoid keeps the specification of the slice format (generic, #! remove/pin/marker/from, own, the marked part, the base in a folder, install scripts at the root, exit codes, said lines) as a document beside its tests, general and not idealkb's; idealkb owns what its slice holds (which files, its markers) and keeps an acceptance test running its scratch bases against the pinned rhizoid. follow_agrees in rhizoid compares against follow.sh only while follow.sh exists, then rhizoid's own tests are the conformance.
+
+Why
+: Each escape had to be closed twice, and a shell check only closes the shape found; rhizoid has the place checks, tests of every escape and a conformance suite. One implementation, one specification, one set of tests.
+
+Rejected
+: Keeping both with follow_agrees forever (every hole twice); rhizoid's spec held in idealkb (the one implementation would conform to a document it does not own); rhizoid defaulting --source to its own clone (rhizoid has no clone of the source; the caller names it); installing into ~/.local/bin (shared, unpinned).

@@ -1039,3 +1039,19 @@ Opened
 
 Rank
 : 1
+
+
+<a id="slice-format-spec"></a>
+### rhizoid specifies the slice format it follows, in one document beside its tests
+
+Status
+: open
+
+Note
+: Decision 2026-12-24-rhizoid-is-the-one-follow: once idealkb's bin/follow.sh goes, rhizoid holds the specification of a slice: generic and its #! lines (remove, pin, marker, from), own, the marked part of AGENTS.md and tables.toml, a base in a folder, install scripts at the root, the refusals, exit codes 0/3/2/1 and the said lines a caller parses (the base changed its generic part, had its own version). Wanted: docs/slice.md (or the README's section) naming each rule with the test that proves it; follow_agrees kept while follow.sh exists. Proof: each rule in the document names a test that exists.
+
+Opened
+: 2026-12-24
+
+Rank
+: 2
