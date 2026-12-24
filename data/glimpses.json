@@ -102,3 +102,4 @@
 {"id":"g-20261224-073020","at":"2026-12-24T07:30:20Z","by":"b-gr-fre--builder--git-rhizoid--follow-remove-escape","kind":"docs","summary":"follow-remove-escape done in rhizoid v0.6.1; follower-side escapes filed","advances":"backlog:follow-remove-escape"}
 {"id":"g-20261224-074833","at":"2026-12-24T07:48:33Z","by":"mll","kind":"docs","summary":"Re-filed follow-side-escapes: match idealkb 0.46.6's symlink and .git refusals"}
 {"id":"g-20261224-082214","at":"2026-12-24T08:22:14Z","by":"mll","kind":"docs","summary":"follow-side-escapes done: rhizoid v0.6.2 writes nothing outside the repository"}
+{"id":"g-20261224-082831","at":"2026-12-24T08:28:31Z","by":"mll","kind":"docs","summary":"Decided: rhizoid follow is the one follow; idealkb's follow.sh goes"}
