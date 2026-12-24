@@ -904,3 +904,21 @@ Entry date
 
 Done
 : git-rhizoid-builder landed follows-idealkb-0451: rhizoid #101 (local route), released v0.5.1 (release PR #102). The failing test was idealkb's test-follow.sh with rhizoid standing in; idealkb was right: follow did not lay bin/install-ikb.sh and bin/install-tad.sh at the repository root nor delete what a '#! remove = FILE' line names. Both added test first; bump refuses a listed or removed path outside the follower. Left: bump's slice commit writes no Takes-out line as update-pins does, so land may refuse it; send_back.rs tests once collided on a temporary folder in CI (passed on re-run).
+
+---
+
+
+<a id="2026-12-24-assemble-shares-its-list"></a>
+### assemble --push shares a list; status says local-only (rhizoid v0.8.0)
+
+Entry date
+: 2026-12-24
+
+Done
+: rhizoid #127, released v0.8.0 (#128). Failing tests first on a file:// bare origin, two review rounds. status run read-only on linux-phone-oco's kernel clone found int/surya/proven and int/surya/running fd78d17954a8 tags only in that clone.
+
+Considered
+: Push also on an unchanged list whose tag exists (done: the same command shares an earlier tag). status and push compare a tag by its tag object. Left open: a clone reached through a symlink matches no graph edge, so assemble --push takes the release prefix v there; status reports each recipe's newest tag only, not older int/ tags.
+
+Rejected
+: Pushing only the refs origin accepts when one is refused (origin could hold a tag without its branches). Moving a ref origin holds behind the clone's (create-only). Pushing or reporting an upstream release tag as base (not the fork's to publish).
