@@ -1013,13 +1013,29 @@ Rank
 ### A #! remove line names one path and cannot delete outside the repository, as idealkb 0.46.2 follow.sh refuses
 
 Status
-: open
+: done
 
 Note
-: Found 2026-12-24 by the programmer reviewing follows-idealkb-0454: idealkb 0.46.1 follow.sh let #! remove = # gone: ../out/file delete outside the repository (the check dropped it as a comment, the removal loop split it into words), and rhizoid v0.5.5 does the same because follow_agrees holds it to follow.sh byte for byte (rhizoid bump has its own check). Re-filed from follow-remove-comment-escape for its name. idealkb fixed it in v0.46.2 (told by its owner): every removal is checked itself - a value with a space or empty is refused (a removal names one path), then the absolute and .. check; exit 2 before anything is laid; bin/test-follow.sh has this shape and fine.sh ../out/file. Wanted: rhizoid follow agrees with 0.46.2 and the pin moves to it. Proof: follow_agrees on 0.46.2 with both cases, nothing outside the repository removed.
+: Done 2026-12-24: rhizoid v0.6.1 (PR #117, release PR #118, tag commit 4808a69, binary and sha256 checked); #116 closed for #117. rhizoid follow refuses as idealkb follow.sh since 0.46.2 does (the pin is 0.46.3): every #! remove value is checked, empty or holding a space refused, exit 2, nothing laid or removed. Stricter than follow.sh 0.46.3 in two places: a last removal line without a newline (its read drops it) and a #! pin = name that is absolute or climbs (rhizoid before v0.6.1 rewrote the version line of any file an absolute name gave). follow.sh 0.46.3 also deletes outside through a glob (#! remove = .*/out/file, dash); told to rhizoid-coordinator for idealkb. Left: row follow-follower-side-escapes.
 
 Opened
 : 2026-12-24
 
 Rank
 : 1
+
+
+<a id="follow-follower-side-escapes"></a>
+### rhizoid follow does not write outside the repository or into .git through what the follower holds or a listed name
+
+Status
+: open
+
+Note
+: Found 2026-12-24 by the programmer reviewing follow-remove-escape, in rhizoid v0.6.1 and idealkb 0.46.3 alike unless said: a symlink the follower holds is followed (repo/link -> ../ext: a listed link/q.sql is written outside, #! remove = link/victim deletes outside); through a dangling symlink rhizoid writes where the shell cp refuses (rhizoid only); a listed .git/config (with #! from) writes the follower config. Other differences, none deletes outside: the shell globs removal words and rhizoid does not; [[:space:]] under bash in a UTF-8 locale is wider than ASCII; a NUL in generic. Wanted: the shared ones told to idealkb and agreed, the rhizoid-only one refused as cp does.
+
+Opened
+: 2026-12-24
+
+Rank
+: 2

@@ -2,7 +2,7 @@
 
 # Index
 
-- [Backlog](backlog.md): 66
+- [Backlog](backlog.md): 67
 - [Concepts](concepts.md): 16
 - [Decisions](decisions.md): 14
 - [Session Log](session_log.md): 57
