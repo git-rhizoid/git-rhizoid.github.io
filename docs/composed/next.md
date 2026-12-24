@@ -19,6 +19,7 @@ The open work: what is in progress first, then what is open by rank, the lowest 
 | 4 | `bump-runs-a-source-migration` | open | bump carries a breaking release: the source's own migration, declared on the edge, runs in the bumped worktree before the gate |
 | 4 | `follow-names-no-user-files` | open | rhizoid follow knows no user's files by name: where a file is laid is said by the source's generic |
 | 4 | `local-only-every-tag` | open | status reports local-only for every int/ tag a clone holds, and a clone reached through a symlink matches its graph edge |
+| 4 | `log-pins-have-a-mover` | open | The design log's tad and ikb pins have a named mover |
 | 4 | `tests-leave-no-temp` | open | rhizoid's tests remove the temp folders they make |
 | 5 | `assemble-carries-sibling-topic-resolutions` | open | rhizoid assemble carries a resolution for sibling topics that change neighbouring lines of one board file, with no topic remade |
 | 5 | `follow-says-its-own-name` | open | rhizoid follow speaks as itself: its refusals and the comment in a new pin do not name idealkb's scripts |
