@@ -885,10 +885,10 @@ Rank
 ### A follower whose bump fails the same way round after round becomes one open item, not a failed round
 
 Status
-: open
+: done
 
 Note
-: Asked 2026-12-23 by the Top, as ideal-knowledge-base did for its round: today one follower's failing bump PR (rhizoid's own idealkb pin, #100 then #101) makes every hourly rhizoid-bump round end failed, though all other pins landed. Wanted: when a pin's bump fails with the same reason in consecutive rounds, rhizoid bump records it once as an open item with its reason and PR (where: the follower's or the graph owner's base, to be decided), reports the round as done with that pin held, and stops reopening the PR until the source or follower changes; the item closes when the pin lands. Proof: a test with a follower whose check fails twice: the second round is not failed and names the held pin.
+: Asked 2026-12-23 by the Top: one follower's failing bump PR (rhizoid's own idealkb pin, #100, #101, #107) made every hourly rhizoid-bump round end failed, though all other pins landed. Done 2026-12-24: rhizoid v0.6.0 (git-rhizoid/rhizoid PR #113, release PR #114, tag commit 94183d8, x86_64 binary and sha256 attached). The record is the bump pull request itself: a failing bump writes its reason (one line) and commit in the PR body. A later failure of the same pin alike is held, names why and the PR, and fails no round. The same release is tried again on the same branch and PR only once the follower's main has moved; a branch someone added to is left alone. Open bump PRs of a pin that is current are closed. The builder stopped at the usage limit after the release; its report was not given, the release was read back by the lane.
 
 Opened
 : 2026-12-23
