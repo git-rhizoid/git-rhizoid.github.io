@@ -99,3 +99,4 @@
 {"id":"g-20261224-034518","at":"2026-12-24T03:45:18Z","by":"mll","kind":"docs","summary":"follows-idealkb-0454 done in rhizoid v0.5.5; remove-line escape filed"}
 {"id":"g-20261224-035335","at":"2026-12-24T03:53:35Z","by":"mll","kind":"docs","summary":"Re-filed follow-remove-escape: match idealkb 0.46.2's removal check"}
 {"id":"g-20261224-071146","at":"2026-12-24T07:11:46Z","by":"mll","kind":"docs","summary":"bump-round-holds-repeats done: rhizoid v0.6.0 holds a repeat failure"}
+{"id":"g-20261224-073020","at":"2026-12-24T07:30:20Z","by":"b-gr-fre--builder--git-rhizoid--follow-remove-escape","kind":"docs","summary":"follow-remove-escape done in rhizoid v0.6.1; follower-side escapes filed","advances":"backlog:follow-remove-escape"}
