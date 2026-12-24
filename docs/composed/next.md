@@ -18,7 +18,6 @@ The open work: what is in progress first, then what is open by rank, the lowest 
 | 4 | `follow-names-no-user-files` | open | rhizoid follow knows no user's files by name: where a file is laid is said by the source's generic |
 | 4 | `local-only-every-tag` | open | status reports local-only for every int/ tag a clone holds, and a clone reached through a symlink matches its graph edge |
 | 4 | `log-pins-have-a-mover` | open | The design log's tad and ikb pins have a named mover |
-| 4 | `tests-leave-no-temp` | open | rhizoid's tests remove the temp folders they make |
 | 5 | `assemble-carries-sibling-topic-resolutions` | open | rhizoid assemble carries a resolution for sibling topics that change neighbouring lines of one board file, with no topic remade |
 | 5 | `follow-says-its-own-name` | open | rhizoid follow speaks as itself: its refusals and the comment in a new pin do not name idealkb's scripts |
 | 5 | `hold-survives-plain-push` | open | A held candidate cannot leave by a plain git push, and a hand-deleted tag takes its hold with it at once |
@@ -30,7 +29,6 @@ The open work: what is in progress first, then what is open by rank, the lowest 
 | 11 | `bump-push-rejection-ends-one-pin` | open | A push GitHub rejects ends that one pin's bump, named with git's reason, and the run goes on to the other pins |
 | 12 | `pin-kind-submodule-gitlink` | open | A pin kind for a git submodule: the gitlink at a path, read by status and moved by bump to a tag's commit |
 | 20 | `agents-md-owner-names-its-session` | open | rhizoid's AGENTS.md Owner line names the owner's session title |
-| 20 | `assemble-test-stays-steady` | open | rhizoid's tests that git init in a temp folder pass every run, not only on a rerun |
 | - | `decide-dot-github-repo` | open | Decide whether a separate git-rhizoid/.github repo is worth adding |
 | - | `design-consumption-side` | open | Design the consumption-side manifest |
 | - | `generic-file-back` | open | Send a follower's changed generic file back to its source as a patch |
