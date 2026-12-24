@@ -14,7 +14,6 @@ The open work: what is in progress first, then what is open by rank, the lowest 
 | 3 | `assemble-stacked-entry-untested` | open | An entry stacked on a later commit of a known-good branch cannot bring that branch's untested commits into a proven tag unseen |
 | 3 | `bump-names-the-revision-it-read` | open | bump names, on each line, the revision and fetch time it read the pin and the source's tags at, and never acts on an unfetched read |
 | 3 | `bump-takes-out-root-installs` | open | bump names bin/install-ikb.sh and bin/install-tad.sh at the repository root on Takes-out lines, as idealkb 0.46.1 does |
-| 3 | `check-json-edges` | open | rhizoid check --json prints the edges a graph states: kind, name, source, followers, pin, moved_by |
 | 3 | `tag-held-as-candidate` | open | An int/ tag held back as a candidate is data: status tells it from a forgotten one, and assemble --push refuses it until it is released |
 | 4 | `bump-runs-a-source-migration` | open | bump carries a breaking release: the source's own migration, declared on the edge, runs in the bumped worktree before the gate |
 | 4 | `follow-names-no-user-files` | open | rhizoid follow knows no user's files by name: where a file is laid is said by the source's generic |
