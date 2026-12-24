@@ -10,7 +10,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - name: tad, from its pinned release
-        run: TAD_DEST="$HOME/.local/bin" ./bin/install-tad.sh && echo "$HOME/.local/bin" >> "$GITHUB_PATH"
-      - name: Data valid, canonical, docs fresh
+      - name: tad and ikb, from their pinned releases
+        run: |
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+          export PATH="$HOME/.local/bin:$PATH"
+          TAD_DEST="$HOME/.local/bin" ./bin/install-tad.sh
+          IKB_DEST="$HOME/.local/bin" sh bin/install-ikb.sh
+          tad engine
+      - name: Data valid, canonical, pages fresh
         run: make verify

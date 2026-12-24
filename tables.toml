@@ -34,6 +34,37 @@ required = true
 name = "rank"
 type = "integer"
 
+# pages written whole by one query (ikb compose), as ideal-knowledge-base declares them
+[tables.composed_pages]
+key = ["page"]
+
+[[tables.composed_pages.fields]]
+name = "page"
+type = "string"
+required = true
+pattern = "^(docs/composed/([a-z0-9]+(-[a-z0-9]+)*/)?[a-z0-9]+(-[a-z0-9]+)*\\.md|docs/composed/README\\.md|OVERVIEW\\.md|README\\.md)$"
+
+[[tables.composed_pages.fields]]
+name = "query"
+type = "string"
+required = true
+pattern = "^[a-z0-9]+(-[a-z0-9]+)*$"
+
+[[tables.composed_pages.fields]]
+name = "about"
+type = "string"
+required = true
+
+[[tables.composed_pages.fields]]
+name = "brief"
+type = "string"
+required = true
+
+[[tables.composed_pages.fields]]
+name = "param"
+type = "string"
+pattern = "^[a-z0-9]+(-[a-z0-9]+)*$"
+
 [tables.concept_sources]
 key = ["concept_id", "source_id"]
 

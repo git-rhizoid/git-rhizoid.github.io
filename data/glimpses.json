@@ -112,3 +112,4 @@
 {"id":"g-20261224-133704","at":"2026-12-24T13:37:04Z","by":"mll","kind":"docs","summary":"Filed local-only-every-tag: older int/ tags and symlinked clones"}
 {"id":"g-20261224-133818","at":"2026-12-24T13:38:18Z","by":"mll","kind":"docs","summary":"Filed tag-held-as-candidate: a deliberately local int/ tag is data"}
 {"id":"g-20261224-183117","at":"2026-12-24T18:31:17Z","by":"mll","kind":"docs","summary":"Filed log-follows-tad-019: render is gone in tad 0.19 and verify passed blind"}
+{"id":"g-20261224-183605","at":"2026-12-24T18:36:05Z","by":"rhizoid-coordinator.77030b","kind":"fix","summary":"composed pages replace tad render's, and verify fails on any failed step","advances":"backlog:log-follows-tad-019"}

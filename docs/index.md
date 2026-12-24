@@ -1,9 +1,11 @@
-<!-- Generated from data/ by tad. Do not edit by hand. -->
+<!-- hand-written -->
+# The Rhizoid design log
 
-# Index
+What was decided and why, what is open, and what was researched, written from the rows of
+[the repository](https://github.com/git-rhizoid/git-rhizoid.github.io).
 
-- [Backlog](backlog.md): 72
-- [Concepts](concepts.md): 16
-- [Decisions](decisions.md): 16
-- [Session Log](session_log.md): 58
-- [Sources](sources.md): 30
+- [The work ahead](composed/next.md)
+- [Decisions](composed/decisions.md)
+- [Concepts](composed/concepts.md)
+- [Session log](composed/session-log.md)
+- [Sources](composed/sources.md)
