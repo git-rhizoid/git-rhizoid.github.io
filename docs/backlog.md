@@ -1100,3 +1100,19 @@ Opened
 
 Rank
 : 4
+
+
+<a id="tag-held-as-candidate"></a>
+### An int/ tag held back as a candidate is data: status tells it from a forgotten one, and assemble --push refuses it until it is released
+
+Status
+: open
+
+Note
+: Asked 2026-12-24 by surya's coordinator after v0.8.0 reported int/surya/proven/fd78d17954a8/2 as local-only: it is local on purpose, a candidate being tried that carries the number because surya's health check reads it from the kernel's name; it is pushed only after it passes on the phone, else removed, so a pushed proven always means proven (the Top's rule). Today status reports it as drift for hours or days, the same as a forgotten tag. Wanted: a held candidate said as data, so status reports it as held (not drift, naming since when and why), assemble --push refuses to push it, and releasing it (after the pass) is one explicit step that --push then shares; a removed candidate leaves no record behind. Where the mark lives is the builder's to decide by the canon - not the tag message, which is immutable and would be pushed with it; e.g. the list file or a ref note in the clone - and the choice is recorded with what was rejected. Proof: a fixture where a held tag reads held, --push refuses it, and after its release --push shares it and status reads current.
+
+Opened
+: 2026-12-24
+
+Rank
+: 3
