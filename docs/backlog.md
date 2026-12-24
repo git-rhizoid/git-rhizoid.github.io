@@ -962,13 +962,13 @@ Rank
 
 
 <a id="follows-idealkb-0454"></a>
-### rhizoid follow refuses an absolute or .. name as idealkb 0.45.2+ follow.sh does, and the pin moves to 0.45.4
+### rhizoid follow refuses an absolute or .. name as idealkb 0.45.2+ follow.sh does, and the pin moves to 0.46.1
 
 Status
-: open
+: done
 
 Note
-: The hourly bump PR git-rhizoid/rhizoid #107 (idealkb pin 0.45.1 -> 0.45.4) fails follow_agrees: since idealkb v0.45.2 follow.sh refuses a listed or removed name that is absolute or holds .. with exit 2 (told by ideal-knowledge-base's owner 2026-12-23), while rhizoid follow lays /q.sql under the base and ends 128 on ../outside.sh. Wanted: rhizoid follow refuses those names the same way, byte for byte and with the same exit, and the Makefile pin moves to IDEALKB_VERSION := 0.45.4. Proof: follow_agrees and idealkb's test-follow with rhizoid standing in pass on 0.45.4.
+: The hourly bump PR git-rhizoid/rhizoid #107 (idealkb pin 0.45.1 -> 0.45.4) failed follow_agrees: since idealkb v0.45.2 follow.sh refuses a listed or removed name that is absolute or holds .. with exit 2, while rhizoid follow laid /q.sql under the base and ended 128 on ../outside.sh. Done 2026-12-24: rhizoid v0.5.5 (PR #111, release PR #112, tag commit 169d22b, binary and sha256 checked); #107 closed for #111. rhizoid follow refuses those names on stderr with exit 2 and lays or removes nothing; the Makefile pin is IDEALKB_VERSION := 0.46.1 (from 0.45.2 to 0.46.1 the refusal is follow.sh's only change). follow_agrees matches output, exit and files over seven refusal cases, and idealkb's test-follow passes with rhizoid standing in. Left: row follow-remove-comment-escape.
 
 Opened
 : 2026-12-24
@@ -1007,3 +1007,19 @@ Opened
 
 Rank
 : 3
+
+
+<a id="follow-remove-comment-escape"></a>
+### A #! remove line with a comment before its name cannot delete outside the repository
+
+Status
+: open
+
+Note
+: Found 2026-12-24 by the programmer reviewing follows-idealkb-0454: idealkb 0.46.1 follow.sh lets #! remove = # gone: ../out/file delete outside the repository, and rhizoid v0.5.5 does the same because follow_agrees holds it to follow.sh byte for byte (rhizoid bump has its own check and is not exposed). Sent to ideal-knowledge-base's owner 2026-12-24. Wanted: once idealkb refuses it, rhizoid follow refuses it the same way and the pin moves to that release. Proof: follow_agrees with the case added, and nothing outside the repository removed.
+
+Opened
+: 2026-12-24
+
+Rank
+: 1
