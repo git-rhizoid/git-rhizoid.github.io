@@ -106,3 +106,4 @@
 {"id":"g-20261224-083028","at":"2026-12-24T08:30:28Z","by":"mll","kind":"docs","summary":"Filed assemble-shares-its-list: assemble --push and local-only in status"}
 {"id":"g-20261224-083928","at":"2026-12-24T08:39:28Z","by":"mll","kind":"docs","summary":"slice-format-spec widened: follow_agrees retires, follow.sh is gone"}
 {"id":"g-20261224-123933","at":"2026-12-24T12:39:33Z","by":"mll","kind":"docs","summary":"edge-moves-checksums done: rhizoid v0.7.0 moves a tool edge's sha256 sums with its pin"}
+{"id":"g-20261224-125134","at":"2026-12-24T12:51:34Z","by":"b-gr-sfs","kind":"docs","summary":"follow's slice format specified in rhizoid's docs/slice.md; follow_agrees retired","advances":"backlog:slice-format-spec"}
