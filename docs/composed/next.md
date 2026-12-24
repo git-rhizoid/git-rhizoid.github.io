@@ -21,6 +21,7 @@ The open work: what is in progress first, then what is open by rank, the lowest 
 | 4 | `tests-leave-no-temp` | open | rhizoid's tests remove the temp folders they make |
 | 5 | `assemble-carries-sibling-topic-resolutions` | open | rhizoid assemble carries a resolution for sibling topics that change neighbouring lines of one board file, with no topic remade |
 | 5 | `follow-says-its-own-name` | open | rhizoid follow speaks as itself: its refusals and the comment in a new pin do not name idealkb's scripts |
+| 5 | `hold-survives-plain-push` | open | A held candidate cannot leave by a plain git push, and a hand-deleted tag takes its hold with it at once |
 | 6 | `zed-integration-cutting` | open | Zed as an integration cutting: grenudi/zed tracking zed-industries/zed's stable release tags, our changes as topics assembled onto each release |
 | 7 | `integration-follows-releases` | open | An integration cutting that tracks fast releases carries its topics onto each new release by itself: merged with rerere, assembled, stopped and reported on a conflict |
 | 8 | `bump-follows-assembled-tags` | open | bump moves a pin to an integration cutting's newest assembled tag, as it does to a cut tag |
