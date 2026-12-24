@@ -115,3 +115,4 @@
 {"id":"g-20261224-183605","at":"2026-12-24T18:36:05Z","by":"rhizoid-coordinator.77030b","kind":"fix","summary":"composed pages replace tad render's, and verify fails on any failed step","advances":"backlog:log-follows-tad-019"}
 {"id":"g-20261224-183952","at":"2026-12-24T18:39:52Z","by":"rhizoid-coordinator.77030b","kind":"docs","summary":"filed log-pins-have-a-mover: the log's tool pins are moved by hand"}
 {"id":"g-20261224-224242","at":"2026-12-24T22:42:42Z","by":"b-gr-cje--builder--git-rhizoid--check-json-edges","kind":"docs","summary":"check-json-edges done in rhizoid v0.8.1: check --json prints every edge","advances":"backlog:check-json-edges"}
+{"id":"g-20261224-225534","at":"2026-12-24T22:55:34Z","by":"mll","kind":"docs","summary":"tag-held-as-candidate done in rhizoid v0.9.0: a candidate tag is held, not pushed","advances":"backlog:tag-held-as-candidate"}
