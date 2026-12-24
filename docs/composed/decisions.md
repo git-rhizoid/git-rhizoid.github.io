@@ -5,6 +5,7 @@
 
 | date | decision | about |
 |---|---|---|
+| 2026-12-24 | `2026-12-24-a-candidate-hold-is-a-ref-of-the-clone` A tag held back as a candidate is marked by a ref of the clone, refs/rhizoid/hold/TAG, naming the tag object; assemble --push refuses it and status says held, until --release or --drop. |  |
 | 2026-12-24 | `2026-12-24-a-tool-edge-moves-its-sha256` A [[tool]] edge names its pinned sums as sha256 = [{key\|line, asset\|path}]; bump moves them with the version, from GitHub's asset digest or the file at the tag, and never writes over a wrong one at the newest version. |  |
 | 2026-12-24 | `2026-12-24-rhizoid-is-the-one-follow` rhizoid follow is the one implementation of following an idealkb-style slice; idealkb's bin/follow.sh goes, update-pins.sh calls a pinned rhizoid, and the slice format is specified in rhizoid. |  |
 | 2026-12-24 | `log-pages-composed-without-the-slice` The design log's pages are five ikb composed pages; the base takes ikb compose and not idealkb's slice | log-follows-tad-019 |
