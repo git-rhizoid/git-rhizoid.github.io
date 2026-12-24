@@ -1058,10 +1058,10 @@ Opened
 ### assemble --push shares the tag and every branch its list names, and status names a list entry or int tag that only the local clone holds
 
 Status
-: open
+: done
 
 Note
-: Asked 2026-12-24 by walleye's coordinator: walleye's proven/6 (google-walleye-lab #2232) is assembled from a list on main naming archive/walleye-panel-s6e3fa5-635fe258b, and that branch and the tag int/walleye/proven/v7.3/5 exist only in the lab machine's clone, not in the fork grenudi/linux, so nobody else can assemble the list. rhizoid (v0.6.2) has --push for bump only; assemble makes tags locally and status does not report a list entry or int tag missing from origin. Wanted: assemble --push pushes the new tag and each entry's branch (and the base, if a fork commit) to the clone's origin, create-only (never moving a branch or tag origin holds differently: that is a finding naming both shas); status reports local-only for a listed branch or an int/ tag that origin lacks, with the push command. Until then the repository's owner pushes them with plain git. Proof: a fixture with a bare origin: assemble --push leaves origin holding the tag and the entries; status before says local-only, after says current; a branch origin holds at another sha is refused.
+: Done 2026-12-24: rhizoid v0.8.0 (#127; release #128, tag 33c257f). assemble LIST --push shares the tag, each entry's branch and a base that is the fork's own tag or a branch, to the clone's origin: create-only and atomic, a ref origin holds at another object is refused (both shas) and then nothing is pushed. status says local-only, with the git push, for a branch or int/ tag a newest tag's list names that origin lacks. A release tag as base is upstream's: neither pushed nor reported. Asked by walleye's coordinator for proven/6 (google-walleye-lab #2232).
 
 Opened
 : 2026-12-24
