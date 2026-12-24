@@ -1068,3 +1068,19 @@ Opened
 
 Rank
 : 2
+
+
+<a id="follow-says-its-own-name"></a>
+### rhizoid follow speaks as itself: its refusals and the comment in a new pin do not name idealkb's scripts
+
+Status
+: open
+
+Note
+: Left by slice-format-spec (v0.7.1): the spec in docs/slice.md is general, but refusals still start with follow.sh: and the comment written into a newly made pin names idealkb's update-pins.sh for any source; kept so far for byte agreement with follow.sh, which is gone (decision 2026-12-24-rhizoid-is-the-one-follow). Wanted: the words name rhizoid follow and the source, changed together with the frozen tests and the spec. Before changing, ask idealkb's owner whether anything parses those words (update-pins.sh parses only the two said lines). Proof: the frozen tests and docs/slice.md with the new words; no idealkb script name in follow's output.
+
+Opened
+: 2026-12-24
+
+Rank
+: 5
