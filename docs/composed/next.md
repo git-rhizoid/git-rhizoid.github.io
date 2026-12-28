@@ -19,6 +19,7 @@ The open work: what is in progress first, then what is open by rank, the lowest 
 | 3 | `bump-takes-out-root-installs` | open | bump names bin/install-ikb.sh and bin/install-tad.sh at the repository root on Takes-out lines, as idealkb 0.46.1 does |
 | 3 | `held-reason-names-cause` | open | A held bump's recorded reason names what failed, not the last line land printed |
 | 4 | `bump-runs-a-source-migration` | open | bump carries a breaking release: the source's own migration, declared on the edge, runs in the bumped worktree before the gate |
+| 4 | `edge-moves-table-fields` | open | A tool edge moves several fields of one table, and sums an asset whose name carries the version |
 | 4 | `follow-names-no-user-files` | open | rhizoid follow knows no user's files by name: where a file is laid is said by the source's generic |
 | 4 | `local-only-every-tag` | open | status reports local-only for every int/ tag a clone holds, and a clone reached through a symlink matches its graph edge |
 | 4 | `log-pins-have-a-mover` | open | The design log's tad and ikb pins have a named mover |

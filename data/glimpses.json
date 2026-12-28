@@ -122,3 +122,4 @@
 {"id":"g-20261228-051119","at":"2026-12-28T05:11:19Z","by":"tad update-pins","kind":"build","summary":"tad 0.20.0: the pin moved, the data re-canonicalized"}
 {"id":"g-20261228-180517","at":"2026-12-28T18:05:17Z","by":"mll","kind":"docs","summary":"files status-names-held-bump and tool-bump-takes-out from surya-lab #789"}
 {"id":"g-20261228-180718","at":"2026-12-28T18:07:18Z","by":"mll","kind":"docs","summary":"tool-bump-takes-out: the interim way is a Takes-out line, never LAND_REVERT_OK"}
+{"id":"g-20261228-185901","at":"2026-12-28T18:59:01Z","by":"mll","kind":"docs","summary":"files edge-moves-table-fields for grig's tad pin"}
