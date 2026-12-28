@@ -119,3 +119,4 @@
 {"id":"g-20261224-225833","at":"2026-12-24T22:58:33Z","by":"mll","kind":"docs","summary":"Filed hold-survives-plain-push: a plain git push can still send a held tag"}
 {"id":"g-20261224-233719","at":"2026-12-24T23:37:19Z","by":"b-gr-tlnt","kind":"docs","summary":"rhizoid's tests leave no folders behind and no longer collide","advances":"backlog:tests-leave-no-temp backlog:assemble-test-stays-steady"}
 {"id":"g-20261228-030838","at":"2026-12-28T03:08:38Z","by":"mll","kind":"docs","summary":"files bump-tells-as-it-goes and held-reason-names-cause from the timer run of 12-28"}
+{"id":"g-20261228-051119","at":"2026-12-28T05:11:19Z","by":"tad update-pins","kind":"build","summary":"tad 0.20.0: the pin moved, the data re-canonicalized"}
