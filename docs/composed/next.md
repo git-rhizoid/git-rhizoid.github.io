@@ -11,9 +11,11 @@ The open work: what is in progress first, then what is open by rank, the lowest 
 | 1 | `graph-names-its-rhizoid` | open | A graph names the rhizoid it needs, so an older host refuses it by that name instead of an unknown field |
 | 1 | `pin-copy-refusal-tells-history-apart` | open | A pin-copies refusal names each copy's way out: a second pin is moved, history is marked rhizoid-records where it lives |
 | 2 | `bump-moves-layer-pins` | open | rhizoid bump moves a [[layer]] pin, the device layer, like a tool or slice pin |
+| 2 | `bump-tells-as-it-goes` | open | bump now tells each pin's step as it goes, not only in the end report |
 | 3 | `assemble-stacked-entry-untested` | open | An entry stacked on a later commit of a known-good branch cannot bring that branch's untested commits into a proven tag unseen |
 | 3 | `bump-names-the-revision-it-read` | open | bump names, on each line, the revision and fetch time it read the pin and the source's tags at, and never acts on an unfetched read |
 | 3 | `bump-takes-out-root-installs` | open | bump names bin/install-ikb.sh and bin/install-tad.sh at the repository root on Takes-out lines, as idealkb 0.46.1 does |
+| 3 | `held-reason-names-cause` | open | A held bump's recorded reason names what failed, not the last line land printed |
 | 4 | `bump-runs-a-source-migration` | open | bump carries a breaking release: the source's own migration, declared on the edge, runs in the bumped worktree before the gate |
 | 4 | `follow-names-no-user-files` | open | rhizoid follow knows no user's files by name: where a file is laid is said by the source's generic |
 | 4 | `local-only-every-tag` | open | status reports local-only for every int/ tag a clone holds, and a clone reached through a symlink matches its graph edge |
