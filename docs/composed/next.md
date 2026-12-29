@@ -10,10 +10,10 @@ The open work: what is in progress first, then what is open by rank, the lowest 
 | - | `implement-cli` | in-progress | Implement the actual rhizoid CLI |
 | 1 | `graph-names-its-rhizoid` | open | A graph names the rhizoid it needs, so an older host refuses it by that name instead of an unknown field |
 | 1 | `pin-copy-refusal-tells-history-apart` | open | A pin-copies refusal names each copy's way out: a second pin is moved, history is marked rhizoid-records where it lives |
+| 1 | `tool-bump-takes-out` | open | A tool bump writes Takes-out for an also file it took lines out of |
 | 2 | `bump-moves-layer-pins` | open | rhizoid bump moves a [[layer]] pin, the device layer, like a tool or slice pin |
 | 2 | `bump-tells-as-it-goes` | open | bump now tells each pin's step as it goes, not only in the end report |
 | 2 | `status-names-held-bump` | open | status names a pin's held bump: its pull request and why it did not land |
-| 2 | `tool-bump-takes-out` | open | A tool bump writes Takes-out for an also file it took lines out of |
 | 3 | `assemble-stacked-entry-untested` | open | An entry stacked on a later commit of a known-good branch cannot bring that branch's untested commits into a proven tag unseen |
 | 3 | `bump-names-the-revision-it-read` | open | bump names, on each line, the revision and fetch time it read the pin and the source's tags at, and never acts on an unfetched read |
 | 3 | `bump-takes-out-root-installs` | open | bump names bin/install-ikb.sh and bin/install-tad.sh at the repository root on Takes-out lines, as idealkb 0.46.1 does |
